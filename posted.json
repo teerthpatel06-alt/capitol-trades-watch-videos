@@ -1,7 +1,34 @@
 [
-  {"date": "2026-11-30", "file": "videos/short1_congress_trades.mp4", "title": "Congress just disclosed these stock trades #Shorts", "topic": "congress: Hern ROK, Hickenlooper SIRI/FWONK, Rand Paul NVDA, Taylor LRCX", "youtube_id": "posted manually by owner"},
-  {"date": "queued", "file": "videos/video1_weekly_recap.mp4", "topic": "weekly recap Nov 24-30", "youtube_id": null},
-  {"date": "queued", "file": "videos/short2_nvidia_earnings.mp4", "topic": "earnings: NVDA Q3 FY27", "youtube_id": null},
-  {"date": "queued", "file": "videos/short3_breakout.mp4", "topic": "lesson: 20-day breakout", "youtube_id": null},
-  {"date": "queued", "file": "videos/short4_2r_rule.mp4", "topic": "lesson: 2R rule + position sizing", "youtube_id": null}
+  {
+    "date": "2026-11-30",
+    "file": "videos/short1_congress_trades.mp4",
+    "title": "Congress just disclosed these stock trades #Shorts",
+    "topic": "congress: Hern ROK, Hickenlooper SIRI/FWONK, Rand Paul NVDA, Taylor LRCX",
+    "youtube_id": "posted manually by owner"
+  },
+  {
+    "date": "2026-11-30",
+    "file": "videos/video1_weekly_recap.mp4",
+    "topic": "weekly recap Nov 24-30",
+    "youtube_id": "5iQ8I00apa4",
+    "title": "Nvidia's $115.8B Quarter + What Congress Bought & Sold This Week"
+  },
+  {
+    "date": "queued",
+    "file": "videos/short2_nvidia_earnings.mp4",
+    "topic": "earnings: NVDA Q3 FY27",
+    "youtube_id": null
+  },
+  {
+    "date": "queued",
+    "file": "videos/short3_breakout.mp4",
+    "topic": "lesson: 20-day breakout",
+    "youtube_id": null
+  },
+  {
+    "date": "queued",
+    "file": "videos/short4_2r_rule.mp4",
+    "topic": "lesson: 2R rule + position sizing",
+    "youtube_id": null
+  }
 ]

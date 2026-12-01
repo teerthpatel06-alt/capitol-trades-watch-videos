@@ -1,6 +1,6 @@
 # Daily Short runbook (for the scheduled task)
 
-Goal: publish ONE new YouTube Short on **Capitol Trades Watch** every day at **6:30 PM New York time**, with no work from the owner.
+Goal: publish ONE new YouTube Short on **Capitol Trades Watch** every day around **6:30 PM New York time**, with no work from the owner.
 
 ## 0. Setup
 - Repo: `teerthpatel06-alt/capitol-trades-watch-videos` (attach with push access, clone `--depth 1`).
@@ -24,11 +24,14 @@ Goal: publish ONE new YouTube Short on **Capitol Trades Watch** every day at **6
 - Never say or imply a member had inside information, never claim copying them makes money, no buy/sell calls, no price targets.
 - If facts can't be verified today, fall back to a trading lesson.
 
-## 4. Publish
+## 4. Publish (through Zapier, free plan: keep Zapier calls to the minimum)
 1. Commit the video + thumbnail, update `posted.json`, push to `main`.
-2. Upload with Windsor.ai for Social Media: `execute_action`, connector `youtube`, account `139882`, action `upload_video`, params:
-   - `video_url`: `https://raw.githubusercontent.com/teerthpatel06-alt/capitol-trades-watch-videos/main/videos/<file>`
-   - `title` (≤100 chars, ends with `#Shorts`), `description` (summary bullets, sources, the not-financial-advice line, 4–6 hashtags), `tags` (8–10)
-   - `made_for_kids: false`, `category_id: "25"`, `privacy_status: "private"`, `publish_at`: today 18:30 in America/New_York with its UTC offset (e.g. `2026-12-01T18:30:00-05:00`). If it is already past 18:15, publish_at = now + 15 minutes.
-3. If YouTube rate-limits the upload: wait 90 s and retry, at most 3 tries total. Never upload the same video twice: record the returned video id in `posted.json` right away and push.
-4. Tell the owner in one short message: the title, the topic, the YouTube link, and the publish time. If the upload failed after 3 tries, say so plainly and say the video is ready in the repo.
+2. Upload with the Zapier connector: `execute_zapier_write_action`, selected_api `YouTubeV4CLIAPI`, action `upload_video`, tool_name `youtube_upload_video`, params:
+   - `video`: `https://raw.githubusercontent.com/teerthpatel06-alt/capitol-trades-watch-videos/main/videos/<file>`
+   - `thumbnail`: the raw URL of the 1280×720 thumbnail in `thumbnails/`
+   - `title` (≤100 chars; Shorts end with `#Shorts`), `description` (summary bullets, sources, the not-financial-advice line, 4–6 hashtags), `tags` (8–10)
+   - `privacy_status: "public"`, `made_for_kids: false`, `notify_subscribers: true`, `default_language: "en"`, `default_audio_language: "en"`
+   - Do NOT set `publish_at` (scheduling needs a YouTube Partner account). The task runs shortly before 6:30 PM ET, so upload as public as soon as the video is ready.
+3. Do not call any other Zapier action (no channel lookups, no inspect calls unless the upload errors on a parameter). The free plan has 100 tasks a month and each call costs 2.
+4. If the upload fails, retry once after 90 s. Never upload the same video twice: record the returned `id` in `posted.json` right away and push.
+5. Tell the owner in one short message: the title, the topic, the YouTube link (`https://www.youtube.com/watch?v=<id>`), or plainly what failed and that the video is ready in the repo.
