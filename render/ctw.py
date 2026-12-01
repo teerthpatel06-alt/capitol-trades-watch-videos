@@ -153,11 +153,58 @@ def out_alpha(t, dur, fade=0.3):
     return 1 - ease((t - (dur - fade)) / fade)
 
 
+VOICE_ON = True     # narrate scenes that have say="..." (Piper "Ryan", see voice.py)
+MASCOT_ON = True    # draw Cap the Bull, lip-synced to the narration
+VOICE_LEAD = 0.25   # seconds of silence before each scene's line
+_MOUTH = None       # per-frame mouth openness for the current render
+
+
+def narrate(scenes, workdir):
+    """Synthesize each scene's `say` line, stretch scene durations to fit, return (voice samples @44.1k, mouth per frame)."""
+    import voice
+    sr = 44100
+    clips = []
+    for i, sc in enumerate(scenes):
+        line = sc.kw.get('say')
+        if not line:
+            clips.append(None)
+            continue
+        p = os.path.join(workdir, f'v{i:02d}.wav')
+        vd = voice.synth(line, p)
+        sc.dur = max(sc.dur, VOICE_LEAD + vd + 0.45)
+        with wave.open(p) as w:
+            vr = w.getframerate()
+            a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+        a = np.interp(np.arange(int(len(a) * sr / vr)) * vr / sr, np.arange(len(a)), a)
+        clips.append(a)
+    total = sum(sc.dur for sc in scenes)
+    out = np.zeros(int(total * sr) + sr)
+    st = 0.0
+    for sc, a in zip(scenes, clips):
+        if a is not None:
+            i0 = int((st + VOICE_LEAD) * sr)
+            out[i0:i0 + len(a)] += a
+        st += sc.dur
+    pk = np.max(np.abs(out)) or 1
+    out = out / pk * 0.92
+    nf = int(round(total * FPS)) + FPS
+    hop = sr // FPS
+    rms = np.array([np.sqrt(np.mean(out[k * hop:(k + 1) * hop] ** 2)) if k * hop < len(out) else 0 for k in range(nf)])
+    m = np.clip(rms / (np.percentile(rms[rms > 0.01], 85) if np.any(rms > 0.01) else 1), 0, 1)
+    m = np.where(m < 0.12, 0, m)
+    mouth = np.convolve(m, [0.25, 0.5, 0.25], 'same')
+    return out, mouth
+
+
 def render(scenes, kind, outpath, music=True, workdir=None):
+    global _MOUTH
     L = layout(kind)
     W, H = L['W'], L['H']
     workdir = workdir or os.path.splitext(outpath)[0] + '_parts'
     os.makedirs(workdir, exist_ok=True)
+    vox = None
+    if VOICE_ON and any(sc.kw.get('say') for sc in scenes):
+        vox, _MOUTH = narrate(scenes, workdir)
     total = sum(s.dur for s in scenes)
     parts, gstart = [], 0.0
     for i, sc in enumerate(scenes):
@@ -176,15 +223,27 @@ def render(scenes, kind, outpath, music=True, workdir=None):
             raise RuntimeError('ffmpeg failed on scene %d' % i)
         os.replace(tmp, part)
         parts.append(part)
-        gstart += sc.dur
+        gstart += n / FPS
+    _MOUTH = None
     lst = os.path.join(workdir, 'list.txt')
     with open(lst, 'w') as fh:
         fh.writelines(f"file '{os.path.abspath(x)}'\n" for x in parts)
     silent = os.path.join(workdir, 'silent.mp4')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', silent], check=True)
-    if music:
+    if music or vox is not None:
         wav = os.path.join(workdir, 'music.wav')
         make_music(wav, total)
+        if vox is not None:
+            with wave.open(wav) as w:
+                mus = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32).reshape(-1, 2)[:, 0] / 32768
+            mix = np.zeros(max(len(mus), int(total * 44100) + 1))
+            mix[:len(mus)] += mus * (0.32 if music else 0)
+            v = vox[:len(mix)]
+            mix[:len(v)] += v
+            mix = np.clip(mix, -0.98, 0.98)
+            pcm = (np.stack([mix, mix], 1) * 32767).astype(np.int16)
+            with wave.open(wav, 'wb') as w:
+                w.setnchannels(2); w.setsampwidth(2); w.setframerate(44100); w.writeframes(pcm.tobytes())
         tmp = outpath[:-4] + '.tmp.mp4'
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', silent, '-i', wav, '-map', '0:v', '-map', '1:a',
                         '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', tmp], check=True)
@@ -194,13 +253,27 @@ def render(scenes, kind, outpath, music=True, workdir=None):
     return total
 
 
+def draw_host(d, L, gt):
+    """Cap the Bull in the corner; mouth follows the narration."""
+    from mascot import draw_mascot, blink_at
+    k = int(round(gt * FPS))
+    m = float(_MOUTH[k]) if _MOUTH is not None and k < len(_MOUTH) else (0.45 if _MOUTH is None and gt < 0 else 0.0)
+    bob = math.sin(gt * 2.1) * 3
+    if L['kind'] == 'short':
+        draw_mascot(d, 200, 1590 + bob, 210, mouth=m, blink=blink_at(gt), tilt=math.sin(gt * 0.9))
+    else:
+        draw_mascot(d, 1815, 950 + bob, 125, mouth=m, blink=blink_at(gt), tilt=math.sin(gt * 0.9))
+
+
 def frame(sc, L, t, gt, total):
     img = background(L['kind']).copy()
     d = ImageDraw.Draw(img)
     a = out_alpha(t, sc.dur) if not sc.kw.get('hold_end') else 1.0
     if not sc.kw.get('no_brand'):
         brand_bar(d, L)
-    sc.fn(d, L, t, sc.dur, a, **{k: v for k, v in sc.kw.items() if k not in ('hold_end', 'no_brand')})
+    sc.fn(d, L, t, sc.dur, a, **{k: v for k, v in sc.kw.items() if k not in ('hold_end', 'no_brand', 'say', 'no_host')})
+    if MASCOT_ON and not sc.kw.get('no_host'):
+        draw_host(d, L, gt)
     # progress bar
     W = L['W']
     if L['kind'] == 'short':

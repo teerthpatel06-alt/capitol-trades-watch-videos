@@ -9,6 +9,14 @@ Two faceless Shorts every NYSE trading day on **Capitol Trades Watch**:
 2. Check the NYSE clock with the day-trader-skill tool: `python3 day-trader-skill/trader-alerts/alerts.py clock`. If today is a weekend or NYSE holiday, **stop: post nothing, send no message**. On a 1:00 PM early-close day the close task still runs at 4:07 PM (data is final by then).
 3. Read `posted.json`. If today's `market-open` / `market-close` entry already has a youtube_id, stop (never double post).
 
+## Voice & host (added Dec 1, 2026)
+- Every video is narrated by an AI voice (Piper TTS, voice "Ryan", free and offline, see `render/voice.py`) and shows **Cap the Bull**, the channel's original cartoon host, lip-synced in the corner (`render/mascot.py`). Both are on by default (`VOICE_ON`, `MASCOT_ON` in `ctw.py`).
+- First run on a new machine: `voice.py` pip-installs `piper-tts` and downloads the voice from Piper's GitHub release (~100 MB, cached in `~/.cache/ctw-voice`). If that fails, set `ctw.VOICE_ON = False` and render silent-with-music rather than skip the video, and say so in the owner message.
+- `market.py` writes the narration automatically from the spec (`narration()`): hook, index board, range, movers, headlines, watch list, outro. To fix a line, add `"say": {"hook": "...", "movers": "..."}` to spec.json (keys: hook, board, chart, movers, orb, headlines, watch, outro). Check the printed lines read naturally: `python3 -c "import json,market; print(market.narration(json.load(open('spec.json'))))"`.
+- Scenes stretch to fit the speech, so a Short runs about 40–60 s. Keep headlines and `why` text short.
+- Long videos: give every `Scene(...)` a `say="..."` line (1–3 short sentences, numbers as on screen) and it is narrated the same way.
+- Upload: "Altered or synthetic content" stays **No**. The narrator is a cartoon with a synthetic voice, not a realistic person or event.
+
 ## 1. Get the data (day-trader-skill + Yahoo)
 - `cd capitol-trades-watch-videos/render && python3 market_data.py open|close > /tmp/data.json`: indices (^GSPC, ^IXIC, ^DJI, ^RUT) with intraday sparklines, SPY 5-minute bars with previous close, and Yahoo's day gainers / losers / most active (price ≥ $5, market cap ≥ $2B).
 - **Open only:** run the opening-range breakout scan: `python3 day-trader-skill/trader-scanner/scan.py orb --json --show 10` (after 9:50 ET; add `--limit 400` or `--watchlist` of the most-active symbols if a full universe scan would take too long). Use the top 1–3 hits with real prices.

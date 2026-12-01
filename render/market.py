@@ -202,31 +202,70 @@ def s_list(d, L, t, dur, A, title, kicker, items, col=GOLD):
     s_bullets(d, L, t, dur, A, title=title, bullets=items, icon_col=col, kicker=kicker, step=0.45)
 
 
+def sp_pct(v):
+    return f"{'up' if v >= 0 else 'down'} {abs(v):.2f} percent".replace('.00 percent', ' percent')
+
+
+def narration(spec):
+    """Spoken lines per scene, built from the same numbers shown on screen.
+    spec["say"] = {"hook": "...", "board": "...", ...} overrides any line; "" mutes one."""
+    k = spec['kind']
+    day = spec['date'].split(',')[0]
+    ix = spec['indices']
+    lines = {}
+    lines['hook'] = f"{', '.join(h.capitalize() if i == 0 else h.lower() for i, h in enumerate(spec['hook']))}. Here's your market {'open' if k == 'open' else 'close'} for {day}."
+    parts = [f"the {i['name']} is {sp_pct(i['chg_pct'])} at {i['last']:,.0f}" if k == 'open' else
+             f"the {i['name']} closed {sp_pct(i['chg_pct'])} at {i['last']:,.0f}" for i in ix[:3]]
+    lines['board'] = (parts[0][0].upper() + parts[0][1:] + (', ' + ', '.join(parts[1:-1]) if len(parts) > 2 else '')
+                      + (f", and {parts[-1]}." if len(parts) > 1 else '.'))
+    r = spec.get('range')
+    if r:
+        lines['chart'] = (f"The S and P 500 has traded between {r['low']:,.0f} and {r['high']:,.0f} so far." if k == 'open' else
+                          f"The S and P 500 traded between {r['low']:,.0f} and {r['high']:,.0f}, and closed at {r['last']:,.0f}.")
+    elif spec.get('spy'):
+        last = spec['spy']['bars'][-1][3]
+        lines['chart'] = f"Here's the S and P 500 in five-minute candles. It's at {last:,.0f} {'right now' if k == 'open' else 'at the close'}."
+    if spec.get('movers'):
+        ms = [f"{m.get('name') or m['sym']} {sp_pct(m['chg_pct'])}" + (f", {m['why']}" if m.get('why') else '') for m in spec['movers'][:3]]
+        lines['movers'] = 'Biggest movers. ' + '. '.join(ms) + '.'
+    if spec.get('orb'):
+        lines['orb'] = 'Breaking above their fifteen-minute highs: ' + ', '.join(o['sym'] for o in spec['orb'][:3]) + '.'
+    if spec.get('headlines'):
+        lines['headlines'] = 'What moved the market. ' + '. '.join(h['text'].rstrip('.') for h in spec['headlines'][:2]) + '.'
+    if spec.get('watch'):
+        lines['watch'] = ('Watch next: ' if k == 'open' else 'Tomorrow, watch for ') + ', and '.join(w[0].lower() + w[1:] if w[:2].istitle() and not w.split()[0].isupper() and k == 'close' and i else w for i, w in enumerate(spec['watch'][:2])) + '.'
+    lines['outro'] = ('Subscribe for the closing recap at four twenty Eastern.' if k == 'open' else
+                      'Subscribe for the opening recap at ten A M Eastern.') + ' Education only, not financial advice.'
+    lines.update(spec.get('say', {}))
+    return lines
+
+
 def scenes_for(spec, kind_layout):
     k = spec['kind']
-    sc = [Scene(3.6, s_hook, lines=spec['hook'], highlight=set(spec.get('highlight', [])), sub=spec['sub'],
+    V = narration(spec)
+    sc = [Scene(3.6, s_hook, lines=spec['hook'], highlight=set(spec.get('highlight', [])), sub=spec['sub'], say=V.get('hook'),
                 kicker='MARKET OPEN' if k == 'open' else 'MARKET CLOSE')]
     sc.append(Scene(6.5, s_board, title='At the opening bell' if k == 'open' else 'How stocks closed',
-                    indices=spec['indices'], time_label=spec['time_label']))
+                    indices=spec['indices'], time_label=spec['time_label'], say=V.get('board')))
     if spec.get('spy'):
         sc.append(Scene(7.0, s_spy, spy=spec['spy'], title='The S&P 500 so far' if k == 'open' else "Today's S&P 500 path",
-                        show_close=(k == 'close')))
+                        show_close=(k == 'close'), say=V.get('chart')))
     elif spec.get('range'):
         sc.append(Scene(6.0, s_range, rng=spec['range'], title='The S&P 500 so far' if k == 'open' else "Today's S&P 500 range",
-                        show_close=(k == 'close')))
+                        show_close=(k == 'close'), say=V.get('chart')))
     if spec.get('movers'):
-        sc.append(Scene(6.5, s_movers, title=spec.get('movers_title', 'Biggest movers'), movers=spec['movers']))
+        sc.append(Scene(6.5, s_movers, title=spec.get('movers_title', 'Biggest movers'), movers=spec['movers'], say=V.get('movers')))
     if spec.get('orb'):
         items = [f"{o['sym']} {money(o['price'])}: {o.get('note', 'above its 15-min high')}" for o in spec['orb'][:3]]
-        sc.append(Scene(6.0, s_list, title='Opening-range breakouts', kicker='SCANNER', items=items, col=GREEN))
+        sc.append(Scene(6.0, s_list, title='Opening-range breakouts', kicker='SCANNER', items=items, col=GREEN, say=V.get('orb')))
     if spec.get('headlines'):
         items = [f"{h['tag']}: {h['text']}" for h in spec['headlines'][:3]]
-        sc.append(Scene(6.5, s_list, title='What moved the market', kicker='NEWS', items=items, col=BLUE))
+        sc.append(Scene(6.5, s_list, title='What moved the market', kicker='NEWS', items=items, col=BLUE, say=V.get('headlines')))
     if spec.get('watch'):
         sc.append(Scene(5.5, s_list, title='Watch next' if k == 'open' else 'Watch tomorrow', kicker='ON DECK',
-                        items=spec['watch'][:3], col=GOLD))
-    sc.append(Scene(3.8, s_outro, cta='Follow for the open & close every day', sub='Prices delayed · Education only · Not financial advice',
-                    hold_end=True))
+                        items=spec['watch'][:3], col=GOLD, say=V.get('watch')))
+    sc.append(Scene(3.8, s_outro, cta='Subscribe · Close recap at 4:20 PM ET' if k == 'open' else 'Subscribe · Open recap at 10 AM ET', sub='Prices delayed · Education only · Not financial advice',
+                    hold_end=True, say=V.get('outro')))
     return sc
 
 
