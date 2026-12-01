@@ -80,7 +80,7 @@ Nvidia's Q3 fiscal 2027 earnings in 30 seconds:
 • Data Center $107.6B, about 93% of revenue
 • Adjusted EPS $2.68 vs ~$2.48 expected (GAAP EPS $2.70)
 • Q4 guidance: $130B ±3%, assuming no China data center compute sales
-• First report under interim CEO Colette Kress after Jensen Huang resigned
+• Reported under interim CEO Colette Kress after Jensen Huang resigned Nov 12; the board reinstated Huang on Nov 23
 
 Source: NVIDIA press release, Nov 17, 2026 (investor.nvidia.com). Education only. Not financial advice.
 

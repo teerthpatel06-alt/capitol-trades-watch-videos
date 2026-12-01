@@ -41,9 +41,9 @@ NV_GUIDE = dict(kicker='Next quarter forecast', value=130, fmt='{:.0f}', prefix=
                 sub='Plus or minus 3%. Assumes zero China data center compute sales.',
                 note='Q4 includes an extra week.')
 NV_CEO = dict(title='The plot twist', kicker='LEADERSHIP', icon_col=RED,
-              bullets=['Jensen Huang resigned as CEO five days before the report.',
-                       'CFO Colette Kress is now interim CEO and CFO.',
-                       'New Vera Rubin systems started shipping this quarter.'])
+              bullets=['Jensen Huang resigned as CEO on Nov 12, five days before the report.',
+                       'CFO Colette Kress delivered the results as interim CEO.',
+                       'The board reinstated Huang as CEO on Nov 23.'])
 
 BO_RULES = dict(title='The rules', kicker='BREAKOUT CHECKLIST', icon_col=GREEN,
                 bullets=['Find the highest close of the last 20 days.',
