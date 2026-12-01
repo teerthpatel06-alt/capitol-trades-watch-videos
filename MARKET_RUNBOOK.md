@@ -14,7 +14,14 @@ Two faceless Shorts every NYSE trading day on **Capitol Trades Watch**:
 - **Open only:** run the opening-range breakout scan: `python3 day-trader-skill/trader-scanner/scan.py orb --json --show 10` (after 9:50 ET; add `--limit 400` or `--watchlist` of the most-active symbols if a full universe scan would take too long). Use the top 1–3 hits with real prices.
 - **Headlines:** `python3 day-trader-skill/trader-news/news.py --tickers <top movers> --hours 18 --no-sec --json` to learn WHY the biggest movers moved. For the overall market, also WebSearch "stock market today" for today's date and use a reputable source (AP, Reuters, CNBC, Yahoo Finance) for the 1–3 macro drivers.
 - **Watch items:** WebSearch today's/tomorrow's economic calendar and big earnings (e.g. "economic calendar this week", "earnings this week"). Only items with a confirmed date and time.
-- **If Yahoo is unreachable** (the domains are not allowed yet), fall back: index levels and % changes from today's AP "How major US stock indexes fared" (close) or a live market blog (open), movers from the same reports, no SPY candle chart (leave `spy` out), and say "Data: news reports" in the description. Every number must still be from today, and two sources should agree.
+- **If Yahoo is unreachable** (the owner can't allow extra domains on their plan, so expect this): build the data with WebFetch/WebSearch instead:
+  - Quotes: WebFetch `https://stockanalysis.com/etf/spy/`, `/etf/qqq/`, `/etf/dia/`, `/etf/iwm/` for price, change %, previous close, open, day range and the timestamp. The timestamp MUST be today (open: after 9:45 AM ET; close: "At close" today). If a page is stale, retry once, then use today's index figures from a reputable live market report (AP, Reuters, CNBC, Yahoo Finance), and two sources must agree.
+  - Board rows: name them "S&P 500 (SPY)", "Nasdaq 100 (QQQ)", "Dow (DIA)", "Russell 2000 (IWM)" and use the ETF price + % change; leave `spark` empty.
+  - Use `"range"` (prev close, open, low, high, last for SPY) instead of `"spy"` bars. The renderer draws a day-range chart.
+  - Movers: WebFetch `https://stockanalysis.com/markets/gainers/` and `/markets/losers/` (open: `/markets/premarket/gainers/` is NOT the open; use the regular lists after 9:45), keep only price ≥ $5 and market cap ≥ $2B. If that leaves too few, use the movers named in today's market reports.
+  - No opening-range breakout scene unless real 5-minute data is available.
+  - Description sources line: "Prices: StockAnalysis.com (delayed). News: <outlets>."
+  - The NYSE clock check (`alerts.py clock`) works offline; still run it.
 
 ## 2. Write spec.json and render
 Spec format is documented at the top of `render/market.py`. Rules:

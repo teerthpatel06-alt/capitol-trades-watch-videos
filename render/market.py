@@ -15,6 +15,7 @@ spec.json (all numbers come from the day-trader-skill tools / Yahoo bars):
   "sub": "Opening bell recap · Dec 1",
   "indices": [{"name": "S&P 500", "sym": "SPY", "last": 684.12, "chg_pct": 0.42, "spark": [..closes..]}],
   "spy": {"sym": "SPY", "bars": [[o,h,l,c,v], ...5-min bars from 9:30], "or_bars": 3, "prev_close": 681.2},
+  "range": {"sym": "SPY", "prev_close": 681.2, "open": 682.0, "low": 679.9, "high": 685.4, "last": 684.1},  # use INSTEAD of "spy" when no 5-min bars
   "movers_title": "Biggest movers at the open",
   "movers": [{"sym": "NVDA", "name": "NVIDIA", "chg_pct": 3.1, "price": 181.2, "why": "earnings beat"}],
   "orb": [{"sym": "AMD", "price": 151.2, "level": 150.4, "note": "broke 15-min high"}],   # optional
@@ -128,6 +129,43 @@ def s_spy(d, L, t, dur, A, spy, title, show_close):
         d.text((L['cx'], bot + 60 * s + dy2), msg, font=font(XB, 44 * s), fill=fc(col, a2 * A), anchor='mt')
 
 
+def s_range(d, L, t, dur, A, rng, title, show_close):
+    """Day range bar for SPY when no intraday bars are available: prev close, open, low, high, last."""
+    s = L['s']
+    x0, colw = L['x0'], L['colw']
+    a, dy = appear(t, 0)
+    d.text((x0, L['top'] + dy), title, font=font(BLACK, 72 * s), fill=fc(WHITE, a * A), anchor='la')
+    d.text((x0, L['top'] + 95 * s + dy), f"{rng['sym']} · today's range", font=font(SEMI, 32 * s), fill=fc(MUTED, a * A), anchor='la')
+    lo, hi, op, last, pc = rng['low'], rng['high'], rng['open'], rng['last'], rng['prev_close']
+    a0, a1 = min(lo, pc), max(hi, pc)
+    pad = (a1 - a0) * 0.15 or 1
+    a0, a1 = a0 - pad, a1 + pad
+    X = lambda p: x0 + (p - a0) / (a1 - a0) * colw
+    cy = (L['top'] + L['bottom']) / 2
+    g = ease((t - 0.4) / 0.8)
+    d.rounded_rectangle([x0, cy - 10 * s, x0 + colw, cy + 10 * s], radius=10 * s, fill=fc(LINE, A))
+    col = GREEN if last >= pc else RED
+    if g > 0:
+        xa, xb = X(lo), X(lo) + (X(hi) - X(lo)) * g
+        d.rounded_rectangle([xa, cy - 22 * s, max(xb, xa + 4), cy + 22 * s], radius=14 * s, fill=fc(fc(col, 0.55), A))
+    marks = [(pc, 'prev close', MUTED, -1, 0.9), (op, 'open', WHITE, 1, 1.3), (last, 'close' if show_close else 'now', col, -1, 1.8)]
+    for i, (p, lab, c, side, t0) in enumerate(marks):
+        a2, dy2 = appear(t, t0)
+        if a2 <= 0:
+            continue
+        x = X(p)
+        y1 = cy - 34 * s if side < 0 else cy + 34 * s
+        y2 = cy - (110 + 70 * (i == 2)) * s if side < 0 else cy + 110 * s
+        d.line([x, y1, x, y2], fill=fc(c, a2 * A), width=max(3, int(4 * s)))
+        d.text((x, y2 + (-8 if side < 0 else 8) * s), f'{lab} {p:,.2f}', font=font(XB, 34 * s), fill=fc(c, a2 * A),
+               anchor='mb' if side < 0 else 'mt')
+    a3, dy3 = appear(t, 2.4)
+    d.text((L['cx'], cy + 230 * s + dy3), f'Range {lo:,.2f} – {hi:,.2f}', font=font(SEMI, 38 * s), fill=fc(MUTED, a3 * A), anchor='mt')
+    chg = (last - pc) / pc * 100
+    d.text((L['cx'], cy + 290 * s + dy3), f"{'Closed' if show_close else 'Now'} {last:,.2f} ({pct(chg)})", font=font(XB, 46 * s),
+           fill=fc(col, a3 * A), anchor='mt')
+
+
 def s_movers(d, L, t, dur, A, title, movers):
     s = L['s']
     x0, colw = L['x0'], L['colw']
@@ -172,6 +210,9 @@ def scenes_for(spec, kind_layout):
                     indices=spec['indices'], time_label=spec['time_label']))
     if spec.get('spy'):
         sc.append(Scene(7.0, s_spy, spy=spec['spy'], title='The S&P 500 so far' if k == 'open' else "Today's S&P 500 path",
+                        show_close=(k == 'close')))
+    elif spec.get('range'):
+        sc.append(Scene(6.0, s_range, rng=spec['range'], title='The S&P 500 so far' if k == 'open' else "Today's S&P 500 range",
                         show_close=(k == 'close')))
     if spec.get('movers'):
         sc.append(Scene(6.5, s_movers, title=spec.get('movers_title', 'Biggest movers'), movers=spec['movers']))
