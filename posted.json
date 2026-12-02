@@ -52,5 +52,13 @@
     "topic": "market-open",
     "youtube_id": "NziBDpiOAYY",
     "uploaded": "2026-12-02"
+  },
+  {
+    "date": "2026-12-02",
+    "file": "videos/2026-12-02_market-close.mp4",
+    "title": "MongoDB −16% as New Customers Slow: Market Close (Dec 2) #Shorts",
+    "topic": "market-close",
+    "youtube_id": null,
+    "uploaded": "2026-12-02"
   }
 ]

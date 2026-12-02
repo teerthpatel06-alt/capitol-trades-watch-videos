@@ -17,7 +17,7 @@ spec.json (all numbers come from the day-trader-skill tools / Yahoo bars):
   "spy": {"sym": "SPY", "bars": [[o,h,l,c,v], ...5-min bars from 9:30], "or_bars": 3, "prev_close": 681.2},
   "range": {"sym": "SPY", "prev_close": 681.2, "open": 682.0, "low": 679.9, "high": 685.4, "last": 684.1},  # use INSTEAD of "spy" when no 5-min bars
   "movers_title": "Biggest movers at the open",
-  "movers": [{"sym": "NVDA", "name": "NVIDIA", "chg_pct": 3.1, "price": 181.2, "why": "earnings beat"}],
+  "movers": [{"sym": "NVDA", "name": "NVIDIA", "chg_pct": 3.1, "price": 181.2, "why": "earnings beat"}],  # optional "chg_txt": "−16%" shows a rounded move
   "orb": [{"sym": "AMD", "price": 151.2, "level": 150.4, "note": "broke 15-min high"}],   # optional
   "headlines": [{"tag": "MACRO", "text": "ISM manufacturing 49.1 vs 48.6 expected"}],     # optional
   "watch": ["Fed's Powell speaks 1 PM", "CRM earnings after the bell"],                  # optional
@@ -193,7 +193,7 @@ def s_movers(d, L, t, dur, A, title, movers):
                 sub = sub[:-1]
             sub += '…'
         d.text((x0 + 36 * s, top + rh * 0.74), sub, font=sf, fill=fc(MUTED, aa, PANEL), anchor='lm')
-        d.text((x0 + colw - 30 * s, top + rh * 0.38), pct(m['chg_pct']), font=font(BLACK, 52 * s), fill=fc(col, aa, PANEL), anchor='rm')
+        d.text((x0 + colw - 30 * s, top + rh * 0.38), (m.get('chg_txt') or pct(m['chg_pct'])), font=font(BLACK, 52 * s), fill=fc(col, aa, PANEL), anchor='rm')
         if m.get('price') is not None:
             d.text((x0 + colw - 30 * s, top + rh * 0.74), money(m['price']), font=font(SEMI, 30 * s), fill=fc(MUTED, aa, PANEL), anchor='rm')
 
@@ -280,12 +280,15 @@ def thumb(spec, path):
     head = 'MARKET OPEN' if spec['kind'] == 'open' else 'MARKET CLOSE'
     d.text((60, 60), head, font=font(BLACK, 92), fill=GOLD, anchor='la', stroke_width=6, stroke_fill=(0, 0, 0))
     d.text((60, 175), spec['date'], font=font(BOLD, 48), fill=MUTED, anchor='la')
-    d.text((60, 260), f"S&P 500 {pct(sp['chg_pct'])}", font=font(BLACK, 120), fill=col, anchor='la', stroke_width=7, stroke_fill=(0, 0, 0))
+    big = spec.get('thumb_big') or {}   # optional {"text": "MONGODB −16%", "up": false}: lead with the day's biggest number
+    if big:
+        col = GREEN if big.get('up') else RED
+    d.text((60, 260), big.get('text') or f"S&P 500 {pct(sp['chg_pct'])}", font=font(BLACK, 120), fill=col, anchor='la', stroke_width=7, stroke_fill=(0, 0, 0))
     if spec.get('movers'):
         x = 60
         for m in spec['movers'][:3]:
             c = GREEN if m['chg_pct'] >= 0 else RED
-            lab = f"{m['sym']} {pct(m['chg_pct'])}"
+            lab = f"{m['sym']} {m.get('chg_txt') or pct(m['chg_pct'])}"
             f = font(BLACK, 50)
             w = f.getlength(lab) + 50
             d.rounded_rectangle([x, 470, x + w, 560], radius=20, fill=fc(c, 0.22), outline=c, width=5)
