@@ -1,2 +1,4 @@
 __pycache__/
 *_parts/
+render/preview/
+render/spec.json
