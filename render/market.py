@@ -12,7 +12,7 @@ spec.json (all numbers come from the day-trader-skill tools / Yahoo bars):
   "time_label": "10:00 AM ET",            # when the data was cut
   "hook": ["STOCKS OPEN", "HIGHER"],      # 2-3 short lines, words in "highlight" go gold
   "highlight": ["HIGHER"],
-  "sub": "Opening bell recap · Dec 1",
+  "sub": "Opening bell recap · Dec 1",    # shown only with "clean_hook": false (default true: hook text alone)
   "indices": [{"name": "S&P 500", "sym": "SPY", "last": 684.12, "chg_pct": 0.42, "spark": [..closes..]}],
   "spy": {"sym": "SPY", "bars": [[o,h,l,c,v], ...5-min bars from 9:30], "or_bars": 3, "prev_close": 681.2},
   "range": {"sym": "SPY", "prev_close": 681.2, "open": 682.0, "low": 679.9, "high": 685.4, "last": 684.1},  # use INSTEAD of "spy" when no 5-min bars
@@ -240,11 +240,16 @@ def narration(spec):
     return lines
 
 
+def s_hook_now(d, L, t, dur, A, **kw):
+    s_hook(d, L, t + 3, dur, A, **kw)   # fully drawn from frame 1, so the first frame already shows the hook
+
+
 def scenes_for(spec, kind_layout):
     k = spec['kind']
     V = narration(spec)
-    sc = [Scene(3.6, s_hook, lines=spec['hook'], highlight=set(spec.get('highlight', [])), sub=spec['sub'], say=V.get('hook'),
-                kicker='MARKET OPEN' if k == 'open' else 'MARKET CLOSE')]
+    clean = spec.get('clean_hook', True)   # first frame: the hook alone as huge text (no chip, sub line or brand bar)
+    sc = [Scene(3.6, s_hook_now if clean else s_hook, lines=spec['hook'], highlight=set(spec.get('highlight', [])), sub='' if clean else spec['sub'],
+                say=V.get('hook'), no_brand=clean, kicker=None if clean else ('MARKET OPEN' if k == 'open' else 'MARKET CLOSE'))]
     sc.append(Scene(6.5, s_board, title='At the opening bell' if k == 'open' else 'How stocks closed',
                     indices=spec['indices'], time_label=spec['time_label'], say=V.get('board')))
     if spec.get('spy'):
