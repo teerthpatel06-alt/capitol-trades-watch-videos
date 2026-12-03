@@ -51,8 +51,11 @@ def s_board(d, L, t, dur, A, title, indices, time_label):
         col = GREEN if ix['chg_pct'] >= 0 else RED
         d.rounded_rectangle([x0, top, x0 + colw, top + rh], radius=22 * s, fill=fc(PANEL, aa), outline=fc(LINE, aa), width=2)
         d.rounded_rectangle([x0, top, x0 + 12 * s, top + rh], radius=6, fill=fc(col, aa))
-        d.text((x0 + 40 * s, top + 52 * s), ix['name'], font=font(BOLD, 44 * s), fill=fc(WHITE, aa, PANEL), anchor='lm')
-        d.text((x0 + 40 * s, top + 120 * s), f"{ix['last']:,.2f}", font=font(MONO_B, 46 * s), fill=fc(MUTED, aa, PANEL), anchor='lm')
+        if ix.get('last') is None:   # % change only (no verified closing level)
+            d.text((x0 + 40 * s, top + rh / 2), ix['name'], font=font(BOLD, 50 * s), fill=fc(WHITE, aa, PANEL), anchor='lm')
+        else:
+            d.text((x0 + 40 * s, top + 52 * s), ix['name'], font=font(BOLD, 44 * s), fill=fc(WHITE, aa, PANEL), anchor='lm')
+            d.text((x0 + 40 * s, top + 120 * s), f"{ix['last']:,.2f}", font=font(MONO_B, 46 * s), fill=fc(MUTED, aa, PANEL), anchor='lm')
         d.text((x0 + colw - 36 * s, top + rh / 2), pct(ix['chg_pct']), font=font(BLACK, 66 * s), fill=fc(col, aa, PANEL), anchor='rm')
         sp = ix.get('spark') or []
         if len(sp) > 2:
@@ -214,7 +217,8 @@ def narration(spec):
     ix = spec['indices']
     lines = {}
     lines['hook'] = f"{', '.join(h.capitalize() if i == 0 else h.lower() for i, h in enumerate(spec['hook']))}. Here's your market {'open' if k == 'open' else 'close'} for {day}."
-    parts = [f"the {i['name']} is {sp_pct(i['chg_pct'])} at {i['last']:,.0f}" if k == 'open' else
+    parts = [f"the {i['name']} {'is' if k == 'open' else 'closed'} {sp_pct(i['chg_pct'])}" if i.get('last') is None else
+             f"the {i['name']} is {sp_pct(i['chg_pct'])} at {i['last']:,.0f}" if k == 'open' else
              f"the {i['name']} closed {sp_pct(i['chg_pct'])} at {i['last']:,.0f}" for i in ix[:3]]
     lines['board'] = (parts[0][0].upper() + parts[0][1:] + (', ' + ', '.join(parts[1:-1]) if len(parts) > 2 else '')
                       + (f", and {parts[-1]}." if len(parts) > 1 else '.'))
