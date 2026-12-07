@@ -1,118 +1,126 @@
 [
-  {
-    "date": "2026-11-30",
-    "file": "videos/short1_congress_trades.mp4",
-    "title": "Congress just disclosed these stock trades #Shorts",
-    "topic": "congress: Hern ROK, Hickenlooper SIRI/FWONK, Rand Paul NVDA, Taylor LRCX",
-    "youtube_id": "posted manually by owner"
-  },
-  {
-    "date": "2026-11-30",
-    "file": "videos/video1_weekly_recap.mp4",
-    "topic": "weekly recap Nov 24-30",
-    "youtube_id": "5iQ8I00apa4",
-    "title": "Nvidia's $115.8B Quarter + What Congress Bought & Sold This Week"
-  },
-  {
-    "date": "queued",
-    "file": "videos/short2_nvidia_earnings.mp4",
-    "topic": "earnings: NVDA Q3 FY27",
-    "youtube_id": null
-  },
-  {
-    "date": "queued",
-    "file": "videos/short3_breakout.mp4",
-    "topic": "lesson: 20-day breakout",
-    "youtube_id": null
-  },
-  {
-    "date": "queued",
-    "file": "videos/short4_2r_rule.mp4",
-    "topic": "lesson: 2R rule + position sizing",
-    "youtube_id": null
-  },
-  {
-    "date": "2026-12-01",
-    "file": "videos/2026-12-01_market-open.mp4",
-    "title": "Stock Market Open Dec 1: S&P 500 +0.32%, Nvidia Leads AI Rebound #Shorts",
-    "topic": "market-open",
-    "youtube_id": "aQQZuqu7VZo"
-  },
-  {
-    "date": "2026-12-01",
-    "file": "videos/2026-12-01_market-close.mp4",
-    "title": "Stock Market Close Dec 1: Nasdaq +1.31%, S&P 500 +0.81% as Chips Rally #Shorts",
-    "topic": "market-close",
-    "youtube_id": "ji1DzfDvzVA"
-  },
-  {
-    "date": "2026-12-02",
-    "file": "videos/2026-12-02_market-open.mp4",
-    "title": "Astera Labs −6.9% at the Open as AI Chips Slide (Dec 2) #Shorts",
-    "topic": "market-open",
-    "youtube_id": "NziBDpiOAYY",
-    "uploaded": "2026-12-02"
-  },
-  {
-    "date": "2026-12-02",
-    "file": "videos/2026-12-02_market-close.mp4",
-    "title": "MongoDB −16% as New Customers Slow: Market Close (Dec 2) #Shorts",
-    "topic": "market-close",
-    "youtube_id": "5DbU_1_XMXg",
-    "uploaded": "2026-12-02"
-  },
-  {
-    "date": "2026-12-03",
-    "file": "videos/2026-12-03_market-open.mp4",
-    "title": "Strategy −15% at the Open as Encryption Fears Sink Bitcoin (Dec 3) #Shorts",
-    "topic": "market-open",
-    "uploaded": "2026-12-03",
-    "seconds": 33.8,
-    "youtube_id": "ppsqqGwKYnE"
-  },
-  {
-    "date": "2026-12-03",
-    "file": "videos/2026-12-03_market-close.mp4",
-    "title": "Cloudflare +16% on NSA Cyber Alert: Market Close (Dec 3) #Shorts",
-    "topic": "market-close",
-    "uploaded": "2026-12-03",
-    "seconds": 27.5,
-    "youtube_id": "bXeDM1pWFnE"
-  },
-  {
-    "date": "2026-12-04",
-    "file": "videos/2026-12-04_market-open.mp4",
-    "title": "Nvidia −7% at the Open on 10-Q Delay Report (Dec 4) #Shorts",
-    "topic": "market-open",
-    "uploaded": "2026-12-04",
-    "seconds": 27.0,
-    "youtube_id": "-Tunw0F-h2g"
-  },
-  {
-    "date": "2026-12-04",
-    "file": "videos/2026-12-04_market-close.mp4",
-    "title": "Nasdaq −2.4% as AI Stocks Sink: Market Close (Dec 4) #Shorts",
-    "topic": "market-close",
-    "uploaded": "2026-12-04",
-    "seconds": 33.0,
-    "youtube_id": "P7q_9Xwz0hM"
-  },
-  {
-    "date": "2026-12-04",
-    "file": null,
-    "title": "S&P 500's 1.5% Gain Gone in One Day: Nvidia −7.8%, Buffett & Congress Trades (Nov 30–Dec 4)",
-    "topic": "weekly-recap",
-    "youtube_id": "We4_xVTK3XU",
-    "uploaded": "2026-12-05",
-    "note": "Uploaded Dec 5 but the run never pushed its files or this entry; added Dec 6 from the channel's video list."
-  },
-  {
-    "date": "2026-12-07",
-    "file": "videos/2026-12-07_market-open.mp4",
-    "title": "Tesla −12% at the Open as SpaceX Merger Talks End (Dec 7) #Shorts",
-    "topic": "market-open",
-    "uploaded": "2026-12-07",
-    "seconds": 26.5,
-    "youtube_id": "I71lVpJpuT0"
-  }
+ {
+  "date": "2026-11-30",
+  "file": "videos/short1_congress_trades.mp4",
+  "title": "Congress just disclosed these stock trades #Shorts",
+  "topic": "congress: Hern ROK, Hickenlooper SIRI/FWONK, Rand Paul NVDA, Taylor LRCX",
+  "youtube_id": "posted manually by owner"
+ },
+ {
+  "date": "2026-11-30",
+  "file": "videos/video1_weekly_recap.mp4",
+  "topic": "weekly recap Nov 24-30",
+  "youtube_id": "5iQ8I00apa4",
+  "title": "Nvidia's $115.8B Quarter + What Congress Bought & Sold This Week"
+ },
+ {
+  "date": "queued",
+  "file": "videos/short2_nvidia_earnings.mp4",
+  "topic": "earnings: NVDA Q3 FY27",
+  "youtube_id": null
+ },
+ {
+  "date": "queued",
+  "file": "videos/short3_breakout.mp4",
+  "topic": "lesson: 20-day breakout",
+  "youtube_id": null
+ },
+ {
+  "date": "queued",
+  "file": "videos/short4_2r_rule.mp4",
+  "topic": "lesson: 2R rule + position sizing",
+  "youtube_id": null
+ },
+ {
+  "date": "2026-12-01",
+  "file": "videos/2026-12-01_market-open.mp4",
+  "title": "Stock Market Open Dec 1: S&P 500 +0.32%, Nvidia Leads AI Rebound #Shorts",
+  "topic": "market-open",
+  "youtube_id": "aQQZuqu7VZo"
+ },
+ {
+  "date": "2026-12-01",
+  "file": "videos/2026-12-01_market-close.mp4",
+  "title": "Stock Market Close Dec 1: Nasdaq +1.31%, S&P 500 +0.81% as Chips Rally #Shorts",
+  "topic": "market-close",
+  "youtube_id": "ji1DzfDvzVA"
+ },
+ {
+  "date": "2026-12-02",
+  "file": "videos/2026-12-02_market-open.mp4",
+  "title": "Astera Labs −6.9% at the Open as AI Chips Slide (Dec 2) #Shorts",
+  "topic": "market-open",
+  "youtube_id": "NziBDpiOAYY",
+  "uploaded": "2026-12-02"
+ },
+ {
+  "date": "2026-12-02",
+  "file": "videos/2026-12-02_market-close.mp4",
+  "title": "MongoDB −16% as New Customers Slow: Market Close (Dec 2) #Shorts",
+  "topic": "market-close",
+  "youtube_id": "5DbU_1_XMXg",
+  "uploaded": "2026-12-02"
+ },
+ {
+  "date": "2026-12-03",
+  "file": "videos/2026-12-03_market-open.mp4",
+  "title": "Strategy −15% at the Open as Encryption Fears Sink Bitcoin (Dec 3) #Shorts",
+  "topic": "market-open",
+  "uploaded": "2026-12-03",
+  "seconds": 33.8,
+  "youtube_id": "ppsqqGwKYnE"
+ },
+ {
+  "date": "2026-12-03",
+  "file": "videos/2026-12-03_market-close.mp4",
+  "title": "Cloudflare +16% on NSA Cyber Alert: Market Close (Dec 3) #Shorts",
+  "topic": "market-close",
+  "uploaded": "2026-12-03",
+  "seconds": 27.5,
+  "youtube_id": "bXeDM1pWFnE"
+ },
+ {
+  "date": "2026-12-04",
+  "file": "videos/2026-12-04_market-open.mp4",
+  "title": "Nvidia −7% at the Open on 10-Q Delay Report (Dec 4) #Shorts",
+  "topic": "market-open",
+  "uploaded": "2026-12-04",
+  "seconds": 27.0,
+  "youtube_id": "-Tunw0F-h2g"
+ },
+ {
+  "date": "2026-12-04",
+  "file": "videos/2026-12-04_market-close.mp4",
+  "title": "Nasdaq −2.4% as AI Stocks Sink: Market Close (Dec 4) #Shorts",
+  "topic": "market-close",
+  "uploaded": "2026-12-04",
+  "seconds": 33.0,
+  "youtube_id": "P7q_9Xwz0hM"
+ },
+ {
+  "date": "2026-12-04",
+  "file": null,
+  "title": "S&P 500's 1.5% Gain Gone in One Day: Nvidia −7.8%, Buffett & Congress Trades (Nov 30–Dec 4)",
+  "topic": "weekly-recap",
+  "youtube_id": "We4_xVTK3XU",
+  "uploaded": "2026-12-05",
+  "note": "Uploaded Dec 5 but the run never pushed its files or this entry; added Dec 6 from the channel's video list."
+ },
+ {
+  "date": "2026-12-07",
+  "file": "videos/2026-12-07_market-open.mp4",
+  "title": "Tesla −12% at the Open as SpaceX Merger Talks End (Dec 7) #Shorts",
+  "topic": "market-open",
+  "uploaded": "2026-12-07",
+  "seconds": 26.5,
+  "youtube_id": "I71lVpJpuT0"
+ },
+ {
+  "date": "2026-12-07",
+  "file": "videos/2026-12-07_market-close.mp4",
+  "title": "Tesla −10% as SpaceX Talks End, Nasdaq −1.5%: Market Close (Dec 7) #Shorts",
+  "topic": "market-close",
+  "uploaded": "2026-12-07",
+  "seconds": 31.6
+ }
 ]
