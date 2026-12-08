@@ -35,3 +35,6 @@ Goal: publish ONE new YouTube Short on **Capitol Trades Watch** every day around
 3. Do not call any other Zapier action (no channel lookups, no inspect calls unless the upload errors on a parameter). The free plan has 100 tasks a month and each call costs 2.
 4. If the upload fails, retry once after 90 s. Never upload the same video twice: record the returned `id` in `posted.json` right away and push.
 5. Tell the owner in one short message: the title, the topic, the YouTube link (`https://www.youtube.com/watch?v=<id>`), or plainly what failed and that the video is ready in the repo.
+
+## Business-growth B-roll (Dec 7, 2026)
+Every Short and long video includes original business-growth motion clips from `render/broll.py` (`s_broll`). See MARKET_RUNBOOK.md "Business-growth B-roll clips".

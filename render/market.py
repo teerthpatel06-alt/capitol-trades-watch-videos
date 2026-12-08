@@ -21,11 +21,14 @@ spec.json (all numbers come from the day-trader-skill tools / Yahoo bars):
   "orb": [{"sym": "AMD", "price": 151.2, "level": 150.4, "note": "broke 15-min high"}],   # optional
   "headlines": [{"tag": "MACRO", "text": "ISM manufacturing 49.1 vs 48.6 expected"}],     # optional
   "watch": ["Fed's Powell speaks 1 PM", "CRM earnings after the bell"],                  # optional
-  "sources": "Prices: Yahoo Finance (15-min delayed). News: Yahoo Finance, SEC EDGAR."
+  "sources": "Prices: Yahoo Finance (15-min delayed). News: Yahoo Finance, SEC EDGAR.",
+  "broll": {"style": "skyline|candles|coins|network", "caption": "CHIPS RALLY", "up": true},  # optional; default: style rotates by date,
+           # caption = last hook line, up = first index's sign; narrate it with "say": {"broll": "..."} (the WHY); false = off
 }
 """
 import json, sys, os
 from ctw import *
+from broll import s_broll, style_for
 
 
 def pct(v):
@@ -256,6 +259,11 @@ def scenes_for(spec, kind_layout):
                 say=V.get('hook'), no_brand=clean, kicker=None if clean else ('MARKET OPEN' if k == 'open' else 'MARKET CLOSE'))]
     sc.append(Scene(6.5, s_board, title='At the opening bell' if k == 'open' else 'How stocks closed',
                     indices=spec['indices'], time_label=spec['time_label'], say=V.get('board')))
+    b = spec.get('broll', {})
+    if b is not False:   # business-growth B-roll cutaway (owner asked Dec 7, 2026); "broll": false turns it off
+        up = b.get('up', spec['indices'][0]['chg_pct'] >= 0)
+        sc.append(Scene(3.2, s_broll, style=b.get('style') or style_for(spec['date'] + k), caption=b.get('caption', spec['hook'][-1]),
+                        kicker=b.get('kicker', 'WHY IT MOVED'), up=up, say=V.get('broll')))
     if spec.get('spy'):
         sc.append(Scene(7.0, s_spy, spy=spec['spy'], title='The S&P 500 so far' if k == 'open' else "Today's S&P 500 path",
                         show_close=(k == 'close'), say=V.get('chart')))
