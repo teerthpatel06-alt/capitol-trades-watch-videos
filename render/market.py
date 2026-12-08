@@ -300,7 +300,7 @@ def thumb(spec, path):
     big = spec.get('thumb_big') or {}   # optional {"text": "MONGODB −16%", "up": false}: lead with the day's biggest number
     if big:
         col = GREEN if big.get('up') else RED
-    d.text((60, 260), big.get('text') or f"S&P 500 {pct(sp['chg_pct'])}", font=font(BLACK, 120), fill=col, anchor='la', stroke_width=7, stroke_fill=(0, 0, 0))
+    d.text((60, 260), big.get('text') or f"{sp['name']} {pct(sp['chg_pct'])}", font=font(BLACK, 120), fill=col, anchor='la', stroke_width=7, stroke_fill=(0, 0, 0))
     if spec.get('movers'):
         x = 60
         for m in spec['movers'][:3]:
