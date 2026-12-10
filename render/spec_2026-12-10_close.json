@@ -1,0 +1,76 @@
+{
+  "kind": "close",
+  "date": "Thu Dec 10, 2026",
+  "time_label": "Closing levels · Dec 10",
+  "hook": [
+    "DOW −3.2%",
+    "FED + AI FEARS"
+  ],
+  "highlight": [
+    "−3.2%"
+  ],
+  "sub": "Closing bell recap · Dec 10",
+  "thumb_big": {
+    "text": "DOW −3.2%",
+    "up": false
+  },
+  "indices": [
+    {
+      "name": "Dow",
+      "sym": "DJI",
+      "last": 49124.93,
+      "chg_pct": -3.17,
+      "spark": []
+    },
+    {
+      "name": "S&P 500",
+      "sym": "SPX",
+      "last": 7044.14,
+      "chg_pct": -2.95,
+      "spark": []
+    },
+    {
+      "name": "Nasdaq",
+      "sym": "IXIC",
+      "last": 23337.79,
+      "chg_pct": -3.02,
+      "spark": []
+    }
+  ],
+  "broll": {
+    "caption": "FED + AI FEARS",
+    "up": false
+  },
+  "movers_title": "Biggest movers today",
+  "movers": [
+    {
+      "sym": "CAT",
+      "name": "Caterpillar",
+      "chg_pct": -7.9,
+      "chg_txt": "−8%",
+      "why": "AI data-center selloff"
+    },
+    {
+      "sym": "NVDA",
+      "name": "Nvidia",
+      "chg_pct": -5.5,
+      "chg_txt": "−5.5%",
+      "why": "19-month low on AI worries"
+    },
+    {
+      "sym": "AVGO",
+      "name": "Broadcom",
+      "chg_pct": 2.0,
+      "chg_txt": "+2%",
+      "why": "beat, raised AI chip forecast"
+    }
+  ],
+  "sources": "Closing levels: Global Eye 24, Trading Economics. News: AP, Reuters, Yahoo Finance.",
+  "say": {
+    "hook": "The Dow dropped 3.2 percent today, on Fed and A I fears. Here's your market close for Thursday.",
+    "board": "The Dow closed down 3.17 percent at 49,125. The S and P 500 fell 2.95 percent, and the Nasdaq fell 3.02 percent.",
+    "broll": "The Fed signaled more rate hikes, and A I stocks sold off on financing worries.",
+    "movers": "Caterpillar fell 8 percent in the A I data center selloff. Nvidia slid 5.5 percent to a 19-month low. Broadcom rose 2 percent after beating forecasts.",
+    "outro": "Subscribe for the opening recap at ten A M Eastern. Education only, not financial advice."
+  }
+}
