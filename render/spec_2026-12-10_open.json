@@ -1,0 +1,61 @@
+{
+  "kind": "open",
+  "date": "Thu Dec 10, 2026",
+  "time_label": "At the open · Source: Reuters",
+  "hook": [
+    "DOW −0.84%",
+    "RATE-HIKE BETS"
+  ],
+  "highlight": [
+    "−0.84%"
+  ],
+  "sub": "Opening bell recap · Dec 10",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "sym": "SPX",
+      "last": 7206.08,
+      "chg_pct": -0.72,
+      "spark": []
+    },
+    {
+      "name": "Nasdaq",
+      "sym": "IXIC",
+      "last": 23872.02,
+      "chg_pct": -0.8,
+      "spark": []
+    },
+    {
+      "name": "Dow",
+      "sym": "DJI",
+      "last": 50310.74,
+      "chg_pct": -0.84,
+      "spark": []
+    }
+  ],
+  "broll": {
+    "caption": "RATE-HIKE BETS",
+    "up": false
+  },
+  "headlines": [
+    {
+      "tag": "ADOBE",
+      "text": "Slides on a weak 2027 outlook"
+    },
+    {
+      "tag": "BROADCOM",
+      "text": "Lifts AI chip forecast to $125B"
+    },
+    {
+      "tag": "CPI",
+      "text": "November prices +3.7% vs a year ago"
+    }
+  ],
+  "sources": "Index levels: Reuters. News: Reuters, Yahoo Finance, Invezz, Unusual Whales.",
+  "say": {
+    "hook": "The Dow is down 0.84 percent at the open, on rate-hike bets. Here's your market open for Thursday.",
+    "broll": "The November inflation report has traders betting on higher rates, and that's weighing on stocks.",
+    "headlines": "Adobe is sliding on a weak 2027 outlook. Broadcom lifted its AI chip forecast to 125 billion dollars.",
+    "board": "The S&P 500 is down 0.72 percent, the Nasdaq is down 0.80, and the Dow is down 0.84 percent."
+  }
+}
