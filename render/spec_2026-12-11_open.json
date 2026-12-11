@@ -1,0 +1,26 @@
+{
+  "kind": "open",
+  "date": "Fri Dec 11, 2026",
+  "time_label": "At the open · Source: Reuters",
+  "hook": ["DOW −0.37%", "AI, RATE WORRIES"],
+  "highlight": ["−0.37%"],
+  "sub": "Opening bell recap · Dec 11",
+  "indices": [
+    {"name": "Dow", "sym": "DJI", "last": 48968.95, "chg_pct": -0.37, "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": 7035.73, "chg_pct": -0.15, "spark": []},
+    {"name": "Nasdaq", "sym": "IXIC", "last": 23358.51, "chg_pct": 0.10, "spark": []}
+  ],
+  "broll": {"caption": "AI, RATE WORRIES", "up": false},
+  "headlines": [
+    {"tag": "CHIPS", "text": "Micron, Broadcom try to bounce back"},
+    {"tag": "GAMESTOP", "text": "Files to sell up to 600M new shares"},
+    {"tag": "OIL", "text": "Falls on Middle East peace hopes"}
+  ],
+  "sources": "Index levels: Reuters. News: Reuters, StockTitan, Finimize.",
+  "say": {
+    "hook": "The Dow is down 0.37 percent at the open, on AI and rate worries. Here's your market open for Friday.",
+    "board": "The Dow is down 0.37 percent, the S&P 500 is down 0.15, and the Nasdaq is up 0.10 percent.",
+    "broll": "After Thursday's big selloff, doubts about AI spending and rate-hike fears are still weighing on stocks.",
+    "headlines": "Chip stocks like Micron are trying to bounce back. GameStop filed to sell up to 600 million new shares. And oil is falling on Middle East peace hopes."
+  }
+}
