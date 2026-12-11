@@ -1,0 +1,29 @@
+{
+  "kind": "close",
+  "date": "Fri Dec 11, 2026",
+  "time_label": "Closing levels · Dec 11",
+  "hook": ["NASDAQ +1.1%", "CHIPS REBOUND"],
+  "highlight": ["+1.1%"],
+  "sub": "Closing bell recap · Dec 11",
+  "thumb_big": {"text": "NASDAQ +1.1%", "up": true},
+  "indices": [
+    {"name": "Nasdaq", "sym": "IXIC", "last": 23587.96, "chg_pct": 1.09, "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": 7066.17, "chg_pct": 0.28, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": 48993.88, "chg_pct": -0.31, "spark": []}
+  ],
+  "broll": {"caption": "CHIPS REBOUND", "up": true},
+  "movers_title": "Biggest movers today",
+  "movers": [
+    {"sym": "AVGO", "name": "Broadcom", "chg_pct": 8.7, "chg_txt": "+8.7%", "why": "led the chip rebound"},
+    {"sym": "MU", "name": "Micron", "chg_pct": 6.6, "chg_txt": "+6.6%", "why": "chipmakers bounce back"},
+    {"sym": "XOM", "name": "Exxon Mobil", "chg_pct": -5.4, "chg_txt": "−5.4%", "why": "oil at 4-month low"}
+  ],
+  "sources": "Closing levels: Yahoo Finance, Trading Economics. News: Reuters, AP, Yahoo Finance, Motley Fool.",
+  "say": {
+    "hook": "The Nasdaq jumped 1.1 percent today, as chip stocks rebounded. Here's your market close for Friday.",
+    "board": "The Nasdaq closed up 1.09 percent at 23,588. The S and P 500 rose 0.28 percent, and the Dow slipped 0.31 percent.",
+    "broll": "Chipmakers bounced back from Thursday's rout, and oil sank to a four-month low.",
+    "movers": "Broadcom jumped 8.7 percent. Micron rose 6.6 percent. Exxon Mobil fell 5.4 percent as oil slid.",
+    "outro": "Subscribe for the full weekly recap tomorrow. Education only, not financial advice."
+  }
+}
