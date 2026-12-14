@@ -1,0 +1,29 @@
+{
+  "kind": "close",
+  "date": "Mon Dec 14, 2026",
+  "time_label": "Closing levels · Source: AP",
+  "hook": ["S&P 500 −1.2%", "BANKS LEAD DROP"],
+  "highlight": ["−1.2%"],
+  "sub": "Closing bell recap · Dec 14",
+  "thumb_big": {"text": "S&P 500 −1.2%", "up": false},
+  "indices": [
+    {"name": "S&P 500", "sym": "SPX", "last": 6984.58, "chg_pct": -1.15, "spark": []},
+    {"name": "Nasdaq", "sym": "IXIC", "last": 23308.75, "chg_pct": -1.18, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": 48499.55, "chg_pct": -1.01, "spark": []}
+  ],
+  "broll": {"caption": "BANKS LEAD DROP", "up": false},
+  "headlines": [
+    {"tag": "BANKS", "text": "Rate worries hit JPMorgan, banks"},
+    {"tag": "BMY", "text": "Stroke drug trial disappoints"}
+  ],
+  "watch": ["PPI inflation data Tuesday", "Oracle's earnings reaction"],
+  "sources": "Closing levels: AP. News: AP, Bloomberg, Yahoo Finance.",
+  "say": {
+    "hook": "The S and P 500 fell 1.2 percent today, as bank stocks led the drop. Here's your market close for Monday.",
+    "board": "The S and P closed down 1.15 percent at 6,985. The Nasdaq lost 1.18 percent, and the Dow fell 1.01 percent.",
+    "broll": "An early gain faded, as rate worries hit banks like JPMorgan.",
+    "headlines": "Bristol Myers also sank after its stroke drug trial disappointed.",
+    "watch": "Tomorrow, watch producer prices, and how Oracle trades after its earnings tonight.",
+    "outro": "Subscribe for the market open every morning. Education only, not financial advice."
+  }
+}
