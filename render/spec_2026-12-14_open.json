@@ -1,0 +1,26 @@
+{
+  "kind": "open",
+  "date": "Mon Dec 14, 2026",
+  "time_label": "At the open · Source: Reuters",
+  "hook": ["BMY −8%", "STROKE DRUG FLOP"],
+  "highlight": ["−8%"],
+  "sub": "Opening bell recap · Dec 14",
+  "indices": [
+    {"name": "Dow", "sym": "DJI", "last": 49018.96, "chg_pct": 0.05, "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": 7081.46, "chg_pct": 0.22, "spark": []},
+    {"name": "Nasdaq", "sym": "IXIC", "last": 23623.20, "chg_pct": 0.15, "spark": []}
+  ],
+  "broll": {"caption": "STROKE DRUG FLOP", "up": false},
+  "headlines": [
+    {"tag": "BMY", "text": "Stroke drug misses Phase 3 goal"},
+    {"tag": "AI", "text": "AI stocks swing after selloff"},
+    {"tag": "ORACLE", "text": "Reports earnings after the close"}
+  ],
+  "sources": "Index levels: Reuters. News: CNBC, Reuters, Investing.com, Yahoo Finance.",
+  "say": {
+    "hook": "Bristol Myers is down about 8 percent after its stroke drug flopped. Here's your market open for Monday.",
+    "board": "The Dow is up 0.05 percent, the S&P 500 is up 0.22, and the Nasdaq is up 0.15 percent.",
+    "broll": "Its blood thinner milvexian, made with J and J, failed to cut repeat strokes in a late-stage trial.",
+    "headlines": "Elsewhere, AI stocks are swinging after last week's selloff, and Oracle reports earnings after the close."
+  }
+}
