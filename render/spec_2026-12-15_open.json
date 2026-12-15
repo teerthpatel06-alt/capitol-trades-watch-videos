@@ -1,0 +1,26 @@
+{
+  "kind": "open",
+  "date": "Tue Dec 15, 2026",
+  "time_label": "At the open · Source: Business Upturn",
+  "hook": ["NASDAQ +0.76%", "ORACLE AI BOOST"],
+  "highlight": ["+0.76%"],
+  "sub": "Opening bell recap · Dec 15",
+  "indices": [
+    {"name": "Nasdaq", "sym": "IXIC", "last": 23486.15, "chg_pct": 0.76, "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": 7014.76, "chg_pct": 0.43, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": 48564.40, "chg_pct": 0.13, "spark": []}
+  ],
+  "broll": {"caption": "ORACLE AI BOOST", "up": true},
+  "headlines": [
+    {"tag": "ORCL", "text": "$42B in new AI cloud contracts"},
+    {"tag": "NET", "text": "Cloudflare signs $8.6B AI deal"},
+    {"tag": "PPI", "text": "Wholesale prices dip 0.1% in Nov"}
+  ],
+  "sources": "Index levels: Business Upturn. News: Reuters, AP, Yahoo Finance, CNBC.",
+  "say": {
+    "hook": "The Nasdaq is up 0.76 percent at the open, thanks to Oracle. Here's your market open for Tuesday.",
+    "board": "The Nasdaq is up 0.76 percent, the S&P 500 is up 0.43, and the Dow is up 0.13 percent.",
+    "broll": "Oracle beat forecasts and signed 42 billion dollars in new AI cloud contracts, easing AI spending fears.",
+    "headlines": "Cloudflare signed an 8.6 billion dollar AI deal, and wholesale prices dipped 0.1 percent in November."
+  }
+}
