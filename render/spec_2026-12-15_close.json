@@ -1,0 +1,66 @@
+{
+  "kind": "close",
+  "date": "Tue Dec 15, 2026",
+  "time_label": "Closing levels · Source: AP",
+  "hook": [
+    "DOW −1.6%",
+    "2026 GAIN GONE"
+  ],
+  "highlight": [
+    "−1.6%"
+  ],
+  "sub": "Closing bell recap · Dec 15",
+  "thumb_big": {
+    "text": "DOW −1.6%",
+    "up": false
+  },
+  "indices": [
+    {
+      "name": "Dow",
+      "sym": "DJI",
+      "last": 47713.51,
+      "chg_pct": -1.62,
+      "spark": []
+    },
+    {
+      "name": "S&P 500",
+      "sym": "SPX",
+      "last": 6893.46,
+      "chg_pct": -1.3,
+      "spark": []
+    },
+    {
+      "name": "Nasdaq",
+      "sym": "IXIC",
+      "last": 23106.43,
+      "chg_pct": -0.87,
+      "spark": []
+    }
+  ],
+  "broll": {
+    "caption": "AI & RATE WORRIES",
+    "up": false
+  },
+  "headlines": [
+    {
+      "tag": "TECH",
+      "text": "Nvidia, Apple, Microsoft weigh"
+    },
+    {
+      "tag": "ORCL",
+      "text": "Oracle up ~9.5% on earnings"
+    }
+  ],
+  "watch": [
+    "Lennar earnings Wed after close"
+  ],
+  "sources": "Closing levels: AP. News: AP, Reuters, Yahoo Finance, Earnings Whispers.",
+  "say": {
+    "hook": "The Dow fell 1.6 percent, wiping out its 2026 gain. Here's your Tuesday close.",
+    "board": "The Dow closed down 1.62 percent at 47,714. The S and P lost 1.3 percent, the Nasdaq 0.87.",
+    "broll": "Worries about A I profits, inflation and rates hit big tech.",
+    "headlines": "Nvidia, Apple and Microsoft weighed. Oracle jumped about 9.5 percent on earnings.",
+    "watch": "Tomorrow, watch Lennar's earnings.",
+    "outro": "Subscribe for the open every morning. Education only, not financial advice."
+  }
+}
