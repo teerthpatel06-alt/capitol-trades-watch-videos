@@ -1,0 +1,26 @@
+{
+  "kind": "open",
+  "date": "Wed Dec 16, 2026",
+  "time_label": "At the open · Source: Business Upturn",
+  "hook": ["NASDAQ +1.02%", "CHIPS REBOUND"],
+  "highlight": ["+1.02%"],
+  "sub": "Opening bell recap · Dec 16",
+  "indices": [
+    {"name": "Nasdaq", "sym": "IXIC", "last": 23341.17, "chg_pct": 1.02, "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": 6928.83, "chg_pct": 0.51, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": 47621.82, "chg_pct": -0.19, "spark": []}
+  ],
+  "broll": {"caption": "CHIPS REBOUND", "up": true},
+  "headlines": [
+    {"tag": "JBL", "text": "Jabil raises 2027 outlook"},
+    {"tag": "PRAX", "text": "FDA rejects epilepsy drug"},
+    {"tag": "RETAIL", "text": "Nov retail sales flat"}
+  ],
+  "sources": "Index levels: Business Upturn. News: Reuters, Yahoo Finance, Unusual Whales.",
+  "say": {
+    "hook": "The Nasdaq is up 1.02 percent at the open as chip stocks bounce back. Here's your market open for Wednesday.",
+    "board": "The Nasdaq is up 1.02 percent, the S&P 500 is up 0.51, and the Dow is down 0.19 percent.",
+    "broll": "Nvidia and Micron led a rebound in AI chip stocks after Oracle's strong forecast.",
+    "headlines": "Jabil raised its 2027 outlook, the FDA rejected Praxis's epilepsy drug, and November retail sales came in flat."
+  }
+}
