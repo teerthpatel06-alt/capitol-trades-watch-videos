@@ -1,0 +1,73 @@
+{
+  "kind": "close",
+  "date": "Thu Dec 17, 2026",
+  "time_label": "Closing moves · Source: TipRanks, AP",
+  "hook": [
+    "NASDAQ +4.14%",
+    "AI CHIPS ROAR"
+  ],
+  "highlight": [
+    "+4.14%"
+  ],
+  "sub": "Closing bell recap · Dec 17",
+  "thumb_big": {
+    "text": "NASDAQ +4.14%",
+    "up": true
+  },
+  "indices": [
+    {
+      "name": "Nasdaq",
+      "sym": "IXIC",
+      "last": null,
+      "chg_pct": 4.14,
+      "spark": []
+    },
+    {
+      "name": "S&P 500",
+      "sym": "SPX",
+      "last": null,
+      "chg_pct": 3.19,
+      "spark": []
+    },
+    {
+      "name": "Dow",
+      "sym": "DJI",
+      "last": null,
+      "chg_pct": 2.21,
+      "spark": []
+    }
+  ],
+  "broll": {
+    "caption": "AI CHIPS ROAR",
+    "up": true
+  },
+  "movers_title": "Biggest movers today",
+  "movers": [
+    {
+      "sym": "NVDA",
+      "name": "Nvidia",
+      "chg_pct": 12.0,
+      "chg_txt": "+12%",
+      "why": "leads AI chip rally"
+    },
+    {
+      "sym": "AMD",
+      "name": "AMD",
+      "chg_pct": 11.0,
+      "chg_txt": "+11%",
+      "why": "joins chip rebound"
+    }
+  ],
+  "watch": [
+    "Reaction to Micron earnings"
+  ],
+  "sources": "Closing moves: TipRanks, AP. News: Reuters, CNBC, Yahoo Finance.",
+  "say": {
+    "hook": "The Nasdaq soared 4.14 percent as A I chips roared. Here's your Thursday close.",
+    "board": "The Nasdaq closed up 4.14 percent, the S and P 500 up 3.19, and the Dow up 2.21.",
+    "broll": "Nvidia jumped after Commerce Secretary Lutnick's Senate testimony eased pressure on the chipmaker.",
+    "movers": "Nvidia closed up about 12 percent. A M D gained about 11.",
+    "watch": "Tomorrow, watch the reaction to Micron's earnings, out tonight.",
+    "outro": "Subscribe for the open every morning. Education only, not financial advice."
+  }
+}
