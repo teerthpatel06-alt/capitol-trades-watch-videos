@@ -1,0 +1,71 @@
+{
+  "kind": "open",
+  "date": "Thu Dec 17, 2026",
+  "time_label": "At the open · Source: Reuters",
+  "hook": [
+    "NASDAQ +1.85%",
+    "CHIPS RALLY"
+  ],
+  "highlight": [
+    "+1.85%"
+  ],
+  "sub": "Opening bell recap · Dec 17",
+  "indices": [
+    {
+      "name": "Nasdaq",
+      "sym": "IXIC",
+      "last": 23881.12,
+      "chg_pct": 1.85,
+      "spark": []
+    },
+    {
+      "name": "S&P 500",
+      "sym": "SPX",
+      "last": 7055.47,
+      "chg_pct": 1.17,
+      "spark": []
+    },
+    {
+      "name": "Dow",
+      "sym": "DJI",
+      "last": 48230.27,
+      "chg_pct": 0.65,
+      "spark": []
+    }
+  ],
+  "broll": {
+    "caption": "CHIPS RALLY",
+    "up": true
+  },
+  "movers_title": "Movers at the open",
+  "movers": [
+    {
+      "sym": "MRNA",
+      "name": "Moderna",
+      "chg_pct": 13.16,
+      "price": 249.89,
+      "why": "bladder cancer shot data"
+    },
+    {
+      "sym": "NVDA",
+      "name": "Nvidia",
+      "chg_pct": 9.25,
+      "price": 134.68,
+      "why": "leads AI chip rally"
+    },
+    {
+      "sym": "LEN",
+      "name": "Lennar",
+      "chg_pct": -5.64,
+      "price": 65.99,
+      "why": "weak 2027 delivery outlook"
+    }
+  ],
+  "sources": "Index levels: Reuters. News: Reuters, Yahoo Finance, Invezz, Investing.com.",
+  "say": {
+    "hook": "The Nasdaq is up 1.85 percent at the open as chip stocks rally again. Here's your market open for Thursday.",
+    "board": "The Nasdaq is up 1.85 percent, the S&P 500 is up 1.17, and the Dow is up 0.65 percent.",
+    "broll": "Nvidia, AMD and Intel jumped as the chip rebound rolled into a second day.",
+    "movers": "Moderna is up 13.16 percent on early bladder cancer data. Nvidia is up 9.25. And Lennar is down 5.64 percent on a weak delivery outlook."
+  }
+}
