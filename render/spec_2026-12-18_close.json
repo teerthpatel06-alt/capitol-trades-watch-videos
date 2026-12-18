@@ -1,0 +1,77 @@
+{
+  "kind": "close",
+  "date": "Fri Dec 18, 2026",
+  "time_label": "Closing moves \u00b7 Source: AP",
+  "hook": [
+    "CARNIVAL +8%",
+    "CRUISES BOOM"
+  ],
+  "highlight": [
+    "+8%"
+  ],
+  "sub": "Closing bell recap \u00b7 Dec 18",
+  "thumb_big": {
+    "text": "CARNIVAL +8%",
+    "up": true
+  },
+  "indices": [
+    {
+      "name": "Nasdaq",
+      "sym": "IXIC",
+      "last": null,
+      "chg_pct": 1.9,
+      "spark": []
+    },
+    {
+      "name": "S&P 500",
+      "sym": "SPX",
+      "last": null,
+      "chg_pct": 1.5,
+      "spark": []
+    },
+    {
+      "name": "Dow",
+      "sym": "DJI",
+      "last": null,
+      "chg_pct": 1.2,
+      "spark": []
+    }
+  ],
+  "broll": {
+    "style": "skyline",
+    "caption": "CRUISES BOOM",
+    "up": true
+  },
+  "movers_title": "Biggest movers today",
+  "movers": [
+    {
+      "sym": "CCL",
+      "name": "Carnival",
+      "chg_pct": 8.0,
+      "chg_txt": "+8%",
+      "why": "bookings stretch into 2028"
+    },
+    {
+      "sym": "DRI",
+      "name": "Darden",
+      "chg_pct": 6.1,
+      "chg_txt": "+6.1%",
+      "why": "revenue beat, raised forecast"
+    },
+    {
+      "sym": "MU",
+      "name": "Micron",
+      "chg_pct": -6.3,
+      "chg_txt": "-6.3%",
+      "why": "flagged weaker NAND demand"
+    }
+  ],
+  "sources": "Closing moves: AP. News: AP, Reuters.",
+  "say": {
+    "hook": "Carnival jumped 8 percent as cruise bookings boomed. Here's your Friday close.",
+    "board": "The Nasdaq closed up 1.9 percent, the S and P 500 up 1.5, and the Dow up 1.2.",
+    "broll": "Carnival says customers are booking cruises further ahead, into 2028, and it raised its dividend 33 percent.",
+    "movers": "Carnival rose 8 percent. Olive Garden owner Darden gained 6.1. Micron fell 6.3 percent.",
+    "outro": "Subscribe for the open every morning. Education only, not financial advice."
+  }
+}
