@@ -1,0 +1,70 @@
+{
+  "kind": "open",
+  "date": "Fri Dec 18, 2026",
+  "time_label": "At the open · Source: Reuters",
+  "hook": [
+    "MICRON −7%",
+    "WEAK OUTLOOK"
+  ],
+  "highlight": [
+    "−7%"
+  ],
+  "sub": "Opening bell recap · Dec 18",
+  "indices": [
+    {
+      "name": "Nasdaq",
+      "sym": "IXIC",
+      "last": 24399.77,
+      "chg_pct": -0.08,
+      "spark": []
+    },
+    {
+      "name": "S&P 500",
+      "sym": "SPX",
+      "last": 7199.26,
+      "chg_pct": 0.04,
+      "spark": []
+    },
+    {
+      "name": "Dow",
+      "sym": "DJI",
+      "last": 49158.93,
+      "chg_pct": 0.38,
+      "spark": []
+    }
+  ],
+  "broll": {
+    "caption": "WEAK OUTLOOK",
+    "up": false
+  },
+  "movers_title": "Movers at the open",
+  "movers": [
+    {
+      "sym": "MU",
+      "name": "Micron",
+      "chg_pct": -7.0,
+      "chg_txt": "−7%",
+      "price": null,
+      "why": "sales outlook misses hopes"
+    },
+    {
+      "sym": "NVDA",
+      "name": "Nvidia",
+      "chg_pct": -1.0,
+      "chg_txt": "−1%",
+      "price": null,
+      "why": "chip rally cools"
+    }
+  ],
+  "sources": "Index levels: Reuters. News: Investing.com, Yahoo Finance, Reuters.",
+  "say": {
+    "hook": "Micron is down more than 7 percent at the open on a weaker outlook. Here's your market open for Friday.",
+    "board": "The Nasdaq is down 0.08 percent, the S&P 500 is up 0.04, and the Dow is up 0.38 percent.",
+    "broll": "Micron guided for about 68 billion dollars in sales. Some analysts hoped for over 70 billion.",
+    "movers": "Micron is down more than 7 percent. Nvidia is down over 1 percent as Thursday's chip rally cools."
+  },
+  "thumb_big": {
+    "text": "MICRON −7%",
+    "up": false
+  }
+}
