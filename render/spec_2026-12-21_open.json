@@ -1,0 +1,29 @@
+{
+  "kind": "open",
+  "date": "Mon Dec 21, 2026",
+  "time_label": "At the open · Source: Reuters",
+  "hook": ["NASDAQ +0.73%", "MEGACAPS LEAD"],
+  "highlight": ["+0.73%"],
+  "sub": "Opening bell recap · Dec 21",
+  "indices": [
+    {"name": "Nasdaq", "sym": "IXIC", "last": 25069.10, "chg_pct": 0.73, "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": 7345.25, "chg_pct": 0.60, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": 49717.33, "chg_pct": 0.29, "spark": []}
+  ],
+  "broll": {"caption": "MEGACAPS LEAD", "up": true},
+  "headlines": [
+    {"tag": "DEAL", "text": "Amazon nuclear deal lifts Vistra"},
+    {"tag": "INDEX", "text": "Anthropic joins the Nasdaq-100"}
+  ],
+  "watch": ["Early close Thu 1 PM, shut Fri"],
+  "sources": "Index levels: Reuters. News: Investing.com, Benzinga, Yahoo Finance.",
+  "say": {
+    "hook": "The Nasdaq is up 0.73 percent at the open. Here's your market open for Monday.",
+    "board": "The Nasdaq is up 0.73 percent, the S&P 500 is up 0.60, and the Dow is up 0.29 percent.",
+    "broll": "Big tech megacaps are leading, as hopes build for a year-end rally.",
+    "headlines": "Vistra is higher after a nuclear power deal with Amazon. And Anthropic joins the Nasdaq 100 today.",
+    "watch": "It's a short week: an early close Thursday, and markets are shut Friday for Christmas.",
+    "outro": "Subscribe for the closing recap at four twenty Eastern. Education only, not financial advice."
+  },
+  "thumb_big": {"text": "NASDAQ +0.73%", "up": true}
+}
