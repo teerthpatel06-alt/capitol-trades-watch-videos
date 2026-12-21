@@ -1,0 +1,29 @@
+{
+  "kind": "close",
+  "date": "Mon Dec 21, 2026",
+  "time_label": "Closing levels · Source: AP",
+  "hook": ["CARS.COM +32%", "BUYOUT AT $17"],
+  "highlight": ["+32%"],
+  "sub": "Closing bell recap · Dec 21",
+  "thumb_big": {"text": "CARS.COM +32%", "up": true},
+  "indices": [
+    {"name": "S&P 500", "sym": "SPX", "last": 7349.16, "chg_pct": 0.66, "spark": []},
+    {"name": "Nasdaq", "sym": "IXIC", "last": 25017.28, "chg_pct": 0.52, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": 49799.83, "chg_pct": 0.45, "spark": []}
+  ],
+  "broll": {"style": "coins", "caption": "BUYOUT AT $17", "up": true},
+  "movers_title": "Biggest movers today",
+  "movers": [
+    {"sym": "CARS", "name": "Cars.com", "chg_pct": 32.0, "chg_txt": "+32%", "why": "Capital One buyout, $17/share"},
+    {"sym": "GM", "name": "General Motors", "chg_pct": 7.4, "chg_txt": "+7.4%", "why": "joined the Nasdaq-100"},
+    {"sym": "ANT", "name": "Anthropic", "chg_pct": -4.2, "chg_txt": "-4.2%", "why": "Nasdaq-100 debut, after 6-day rally"}
+  ],
+  "sources": "Closing levels and moves: AP. News: AP, Benzinga, Yahoo Finance.",
+  "say": {
+    "hook": "Cars dot com jumped 32 percent on a buyout. Here's your Monday close.",
+    "board": "The S and P 500 rose 0.66 percent, for a fourth straight gain. The Nasdaq added 0.52, and the Dow 0.45.",
+    "broll": "Capital One is buying Cars dot com for 17 dollars a share in cash, about 993 million dollars.",
+    "movers": "Cars dot com rose 32 percent. General Motors gained 7.4 after joining the Nasdaq 100. Anthropic fell 4.2 percent in its Nasdaq 100 debut.",
+    "outro": "Subscribe for the open every morning. Education only, not financial advice."
+  }
+}
