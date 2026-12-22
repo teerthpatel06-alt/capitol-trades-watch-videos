@@ -1,0 +1,29 @@
+{
+  "kind": "close",
+  "date": "Tue Dec 22, 2026",
+  "time_label": "Closing levels · Source: AP",
+  "hook": ["AMD −5.8%", "CHINA CHIP BILL"],
+  "highlight": ["−5.8%"],
+  "sub": "Closing bell recap · Dec 22",
+  "thumb_big": {"text": "AMD −5.8%", "up": false},
+  "indices": [
+    {"name": "Nasdaq", "sym": "IXIC", "last": 24745.98, "chg_pct": -1.08, "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": 7318.07, "chg_pct": -0.42, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": 49781.23, "chg_pct": -0.04, "spark": []}
+  ],
+  "broll": {"style": "candles", "caption": "CHINA CHIP BILL", "up": false},
+  "movers_title": "Biggest movers today",
+  "movers": [
+    {"sym": "AMD", "name": "AMD", "chg_pct": -5.8, "chg_txt": "−5.8%", "why": "China chip export bill"},
+    {"sym": "NVDA", "name": "Nvidia", "chg_pct": -4.6, "chg_txt": "−4.6%", "why": "export bill + S&P rating cut"},
+    {"sym": "GILD", "name": "Gilead", "chg_pct": 3.8, "chg_txt": "+3.8%", "why": "FDA OK for myeloma therapy"}
+  ],
+  "sources": "Closing levels and moves: AP. News: AP, Reuters, CNBC.",
+  "say": {
+    "hook": "A M D sank almost 6 percent on a China chip bill. Here's your Tuesday close.",
+    "board": "The Nasdaq fell 1.1 percent, ending a four day win streak. The S and P 500 slipped 0.4, and the Dow was nearly flat.",
+    "broll": "Congress passed a bill to keep the most advanced U.S. chips out of China.",
+    "movers": "A M D fell 5.8 percent. Nvidia lost 4.6, also hit by a credit rating cut. Gilead rose 3.8 on an F D A approval.",
+    "outro": "Subscribe for the open every morning. Education only, not financial advice."
+  }
+}
