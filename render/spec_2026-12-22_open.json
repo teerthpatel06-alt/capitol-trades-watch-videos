@@ -1,0 +1,80 @@
+{
+  "kind": "open",
+  "date": "Tue Dec 22, 2026",
+  "time_label": "At the open · Source: Reuters",
+  "hook": [
+    "NASDAQ −1.12%",
+    "CHIP BILL HITS"
+  ],
+  "highlight": [
+    "−1.12%"
+  ],
+  "sub": "Opening bell recap · Dec 22",
+  "indices": [
+    {
+      "name": "Nasdaq",
+      "sym": "IXIC",
+      "last": 24737.41,
+      "chg_pct": -1.12,
+      "spark": []
+    },
+    {
+      "name": "S&P 500",
+      "sym": "SPX",
+      "last": 7313.68,
+      "chg_pct": -0.48,
+      "spark": []
+    },
+    {
+      "name": "Dow",
+      "sym": "DJI",
+      "last": 49787.29,
+      "chg_pct": -0.03,
+      "spark": []
+    }
+  ],
+  "broll": {
+    "caption": "CHIP BILL HITS",
+    "up": false
+  },
+  "movers_title": "Chip stocks at the open",
+  "movers": [
+    {
+      "sym": "AMD",
+      "name": "AMD",
+      "chg_pct": -7.4,
+      "why": "China chip export bill",
+      "chg_txt": "−7.4%"
+    },
+    {
+      "sym": "MU",
+      "name": "Micron",
+      "chg_pct": -4.79,
+      "why": "China chip export bill",
+      "chg_txt": "−4.8%"
+    },
+    {
+      "sym": "NVDA",
+      "name": "Nvidia",
+      "chg_pct": -4.28,
+      "why": "China chip export bill",
+      "chg_txt": "−4.3%"
+    }
+  ],
+  "watch": [
+    "Early close Thu 1 PM, shut Fri"
+  ],
+  "sources": "Index levels: Reuters (via Investing.com). News: Reuters, Invezz, OnInvest.",
+  "say": {
+    "hook": "The Nasdaq is down 1.12 percent at the open. Here's your market open for Tuesday.",
+    "board": "The Nasdaq is down 1.12 percent, the S&P 500 is down 0.48, and the Dow is down 0.03.",
+    "broll": "The House passed a bill limiting China's access to U.S. A.I. chips.",
+    "movers": "Chip stocks are taking the hit. A M D is down 7.4 percent, Micron 4.8, and Nvidia 4.3.",
+    "watch": "Short week: early close Thursday, and markets are shut Friday for Christmas.",
+    "outro": "Subscribe for the closing recap at four twenty Eastern. Education only, not financial advice."
+  },
+  "thumb_big": {
+    "text": "NASDAQ −1.12%",
+    "up": false
+  }
+}
