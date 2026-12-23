@@ -1,0 +1,70 @@
+{
+  "kind": "open",
+  "date": "Wed Dec 23, 2026",
+  "time_label": "9:40 AM ET · Source: Benzinga",
+  "hook": [
+    "DOW +0.22%",
+    "SHRUGS OFF PCE"
+  ],
+  "highlight": [
+    "+0.22%"
+  ],
+  "sub": "Opening bell recap · Dec 23",
+  "indices": [
+    {
+      "name": "Dow",
+      "sym": "DJI",
+      "last": 49891.26,
+      "chg_pct": 0.22,
+      "spark": []
+    },
+    {
+      "name": "S&P 500",
+      "sym": "SPX",
+      "last": 7315.45,
+      "chg_pct": -0.04,
+      "spark": []
+    },
+    {
+      "name": "Nasdaq",
+      "sym": "IXIC",
+      "last": 24736.51,
+      "chg_pct": -0.04,
+      "spark": []
+    }
+  ],
+  "broll": {
+    "caption": "SHRUGS OFF PCE",
+    "up": true
+  },
+  "headlines": [
+    {
+      "tag": "MACRO",
+      "text": "PCE inflation 3.8% vs 3.7% expected"
+    },
+    {
+      "tag": "MACRO",
+      "text": "Core PCE 3.4%, a 3-year high"
+    },
+    {
+      "tag": "CHINA",
+      "text": "Beijing weighs rare earth export ban"
+    }
+  ],
+  "watch": [
+    "Early close Thu 1 PM, shut Fri"
+  ],
+  "sources": "Index levels: Benzinga (9:40 AM ET), cross-checked with Invezz. Inflation data: Reuters, Quartz. China: Reuters via Forbes.",
+  "say": {
+    "hook": "The Dow is up 0.22 percent, shrugging off hot inflation. Here's Wednesday's open.",
+    "board": "The Dow is up 0.22 percent, while the S&P 500 and the Nasdaq are both down 0.04.",
+    "broll": "November inflation came in at 3.8 percent, a touch hotter than the 3.7 expected.",
+    "headlines": "Core inflation hit 3.4 percent, a three-year high. And China is reportedly weighing a rare earth export ban over the U.S. chip bill.",
+    "watch": "Early close Thursday, and markets are shut Friday for Christmas.",
+    "outro": "Subscribe for the closing recap at four twenty Eastern. Education only, not financial advice."
+  },
+  "thumb_big": {
+    "text": "DOW +0.22%",
+    "up": true
+  }
+}
