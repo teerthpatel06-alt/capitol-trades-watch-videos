@@ -1,0 +1,66 @@
+{
+  "kind": "open",
+  "date": "Thu Dec 24, 2026",
+  "time_label": "At the open · Source: Reuters",
+  "hook": [
+    "NASDAQ +0.33%",
+    "CHINA TRUCE"
+  ],
+  "highlight": [
+    "+0.33%"
+  ],
+  "sub": "Opening bell recap · Dec 24",
+  "indices": [
+    {
+      "name": "Nasdaq",
+      "sym": "IXIC",
+      "last": 25111.05,
+      "chg_pct": 0.33,
+      "spark": []
+    },
+    {
+      "name": "Dow",
+      "sym": "DJI",
+      "last": 50234.93,
+      "chg_pct": 0.26,
+      "spark": []
+    },
+    {
+      "name": "S&P 500",
+      "sym": "SPX",
+      "last": 7396.35,
+      "chg_pct": 0.24,
+      "spark": []
+    }
+  ],
+  "broll": {
+    "caption": "CHINA TRUCE",
+    "up": true
+  },
+  "headlines": [
+    {
+      "tag": "TRADE",
+      "text": "US-China tariff truce runs to July 10"
+    },
+    {
+      "tag": "STOCKS",
+      "text": "Rare earth miners slip on the deal"
+    }
+  ],
+  "watch": [
+    "Early close 1 PM, shut Friday"
+  ],
+  "sources": "Index levels: Reuters (at the open). News: Reuters, Benzinga, Yahoo Finance, 24/7 Wall St.",
+  "say": {
+    "hook": "The Nasdaq is up 0.33 percent on the U.S. China trade truce. Here's your Christmas Eve open.",
+    "board": "The Nasdaq is up 0.33 percent at 25,111. The Dow is up 0.26 percent, and the S and P 500 is up 0.24.",
+    "broll": "Washington and Beijing extended their tariff truce by six months.",
+    "headlines": "Tariff caps now run to July 10. Rare earth miners slipped, since easier Chinese supply hurts their case.",
+    "watch": "Markets close early at one P M today, and are shut Friday for Christmas.",
+    "outro": "Subscribe for the closing recap at four twenty Eastern. Education only, not financial advice."
+  },
+  "thumb_big": {
+    "text": "NASDAQ +0.33%",
+    "up": true
+  }
+}
