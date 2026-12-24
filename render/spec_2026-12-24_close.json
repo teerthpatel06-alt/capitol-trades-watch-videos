@@ -1,0 +1,29 @@
+{
+  "kind": "close",
+  "date": "Thu Dec 24, 2026",
+  "time_label": "Closing levels · Source: AP",
+  "hook": ["XPLR +96%", "ARES BUYOUT"],
+  "highlight": ["+96%"],
+  "sub": "Closing bell recap · Dec 24",
+  "thumb_big": {"text": "XPLR +96%", "up": true},
+  "indices": [
+    {"name": "Dow", "sym": "DJI", "last": 50539.15, "chg_pct": 0.86, "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": 7430.93, "chg_pct": 0.71, "spark": []},
+    {"name": "Nasdaq", "sym": "IXIC", "last": 25187.15, "chg_pct": 0.63, "spark": []}
+  ],
+  "broll": {"style": "coins", "caption": "ARES BUYOUT", "up": true},
+  "movers_title": "Biggest movers today",
+  "movers": [
+    {"sym": "XIFR", "name": "XPLR Infrastructure", "chg_pct": 96.1, "chg_txt": "+96.1%", "why": "Ares $11/unit cash buyout"},
+    {"sym": "GNRC", "name": "Generac", "chg_pct": 6.4, "chg_txt": "+6.4%", "why": "top S&P 500 gainer"},
+    {"sym": "GSHD", "name": "Goosehead", "chg_pct": -6.65, "chg_txt": "−6.7%", "why": "restated past results"}
+  ],
+  "sources": "Closing levels: AP. Moves and news: Stock Titan, Kiplinger, Motley Fool, PR Newswire.",
+  "say": {
+    "hook": "X P L R nearly doubled on a buyout. Here's your Christmas Eve close.",
+    "board": "In a short session, the Dow rose 0.9 percent, the S and P 500 gained 0.7, and the Nasdaq added 0.6.",
+    "broll": "An Ares fund agreed to buy X P L R for eleven dollars a unit in cash.",
+    "movers": "X P L R jumped 96 percent. Generac rose 6.4, the top S and P gainer. Goosehead fell 6.7 after restating past results.",
+    "outro": "Markets are closed Friday. Subscribe for the open Monday morning. Education only, not financial advice."
+  }
+}
