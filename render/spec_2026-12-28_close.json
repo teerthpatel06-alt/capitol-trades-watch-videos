@@ -1,0 +1,29 @@
+{
+  "kind": "close",
+  "date": "Mon Dec 28, 2026",
+  "time_label": "Closing levels · Source: Reuters",
+  "hook": ["CRML +19%", "RARE EARTHS POP"],
+  "highlight": ["+19%"],
+  "sub": "Closing bell recap · Dec 28",
+  "thumb_big": {"text": "CRML +19%", "up": true},
+  "indices": [
+    {"name": "Nasdaq", "sym": "IXIC", "last": null, "chg_pct": -0.37, "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": null, "chg_pct": -0.16, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": null, "chg_pct": -0.11, "spark": []}
+  ],
+  "broll": {"style": "network", "caption": "RARE EARTHS POP", "up": true},
+  "movers_title": "Biggest movers today",
+  "movers": [
+    {"sym": "CRML", "name": "Critical Metals", "chg_pct": 19.4, "chg_txt": "+19.4%", "why": "China rare-earth curb talk"},
+    {"sym": "USAR", "name": "USA Rare Earth", "chg_pct": 13.1, "chg_txt": "+13.1%", "why": "China rare-earth curb talk"},
+    {"sym": "NCLH", "name": "Norwegian Cruise", "chg_pct": -3.1, "chg_txt": "−3.1%", "why": "US strikes on Cuba"}
+  ],
+  "sources": "Closing levels: Reuters, cross-checked with The Company Chronicle. Moves and news: Reuters, The Company Chronicle, Yahoo Finance.",
+  "say": {
+    "hook": "Critical Metals jumped 19 percent as rare earth stocks popped. Here's Monday's close.",
+    "board": "The Nasdaq slipped 0.37 percent, the S and P 500 fell 0.16, and the Dow dipped 0.11.",
+    "broll": "China is weighing rare earth export curbs to hit back at the U.S. chip law.",
+    "movers": "Critical Metals rose 19.4 percent and USA Rare Earth 13.1. Norwegian Cruise fell 3.1 after the U.S. strikes on Cuba.",
+    "outro": "Subscribe for the open tomorrow morning. Education only, not financial advice."
+  }
+}
