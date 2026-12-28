@@ -1,0 +1,27 @@
+{
+  "kind": "open",
+  "date": "Mon Dec 28, 2026",
+  "time_label": "At the open · Source: Reuters",
+  "hook": ["NASDAQ −0.62%", "CHIP BILL BITES"],
+  "highlight": ["−0.62%"],
+  "sub": "Opening bell recap · Dec 28",
+  "indices": [
+    {"name": "Nasdaq", "sym": "IXIC", "last": null, "chg_pct": -0.62, "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": null, "chg_pct": -0.48, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": null, "chg_pct": -0.16, "spark": []}
+  ],
+  "broll": {"caption": "CHIP BILL BITES", "up": false},
+  "headlines": [
+    {"tag": "CHIPS", "text": "China chip curbs set to become law"},
+    {"tag": "WORLD", "text": "US strikes on Cuba stoke tensions"}
+  ],
+  "sources": "Index moves: Reuters (at the open), cross-checked with Fox Business and Business Upturn. News: Reuters, Yahoo Finance, Fox Business.",
+  "say": {
+    "hook": "The Nasdaq is down 0.62 percent as the China chip bill bites. Here's Monday's open.",
+    "board": "The Nasdaq is down 0.62 percent, the S and P 500 is down 0.48, and the Dow is off 0.16.",
+    "broll": "Trump says he'll let the China chip curbs become law without his signature.",
+    "headlines": "That revived worries about the A I trade. And U.S. strikes on Cuba added to the jitters.",
+    "outro": "Subscribe for the closing recap at four twenty Eastern. Education only, not financial advice."
+  },
+  "thumb_big": {"text": "NASDAQ −0.62%", "up": false}
+}
