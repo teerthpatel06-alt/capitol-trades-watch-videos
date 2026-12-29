@@ -1,0 +1,29 @@
+{
+  "kind": "open",
+  "date": "Tue Dec 29, 2026",
+  "time_label": "At the open · Source: Business Upturn",
+  "hook": ["CRML +13%", "RARE EARTHS RUN"],
+  "highlight": ["+13%"],
+  "sub": "Opening bell recap · Dec 29",
+  "indices": [
+    {"name": "S&P 500", "sym": "SPX", "last": null, "chg_pct": -0.13, "spark": []},
+    {"name": "Nasdaq", "sym": "IXIC", "last": null, "chg_pct": -0.07, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": null, "chg_pct": -0.03, "spark": []}
+  ],
+  "broll": {"style": "coins", "caption": "RARE EARTHS RUN", "up": true},
+  "movers_title": "China plays at the open",
+  "movers": [
+    {"sym": "CRML", "name": "Critical Metals", "chg_pct": 13.0, "why": "rare earth supply worries", "chg_txt": "+13%"},
+    {"sym": "USAR", "name": "USA Rare Earth", "chg_pct": 7.0, "why": "rare earth supply worries", "chg_txt": "+7%"},
+    {"sym": "XPEV", "name": "XPeng", "chg_pct": 6.3, "why": "China EVs rally before deliveries", "chg_txt": "+6.3%"}
+  ],
+  "sources": "Index moves and movers: Business Upturn (at the open), cross-checked with StockTitan pre-market data. News: Yahoo Finance, Business Upturn.",
+  "say": {
+    "hook": "Critical Metals is up 13 percent as rare earths run again. Here's Tuesday's open.",
+    "board": "The big indexes are barely moving. The S and P 500 is down 0.13 percent, the Nasdaq 0.07, and the Dow 0.03.",
+    "broll": "U.S.-China supply worries are lifting rare earth miners.",
+    "movers": "Critical Metals is up 13 percent, USA Rare Earth 7, and XPeng 6.3 as China E V stocks rally before delivery reports.",
+    "outro": "Subscribe for the closing recap at four twenty Eastern. Education only, not financial advice."
+  },
+  "thumb_big": {"text": "CRML +13%", "up": true}
+}
