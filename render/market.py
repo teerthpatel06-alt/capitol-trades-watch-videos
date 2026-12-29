@@ -59,7 +59,7 @@ def s_board(d, L, t, dur, A, title, indices, time_label):
         else:
             d.text((x0 + 40 * s, top + 52 * s), ix['name'], font=font(BOLD, 44 * s), fill=fc(WHITE, aa, PANEL), anchor='lm')
             d.text((x0 + 40 * s, top + 120 * s), f"{ix['last']:,.2f}", font=font(MONO_B, 46 * s), fill=fc(MUTED, aa, PANEL), anchor='lm')
-        d.text((x0 + colw - 36 * s, top + rh / 2), pct(ix['chg_pct']), font=font(BLACK, 66 * s), fill=fc(col, aa, PANEL), anchor='rm')
+        d.text((x0 + colw - 36 * s, top + rh / 2), ix.get('chg_txt') or pct(ix['chg_pct']), font=font(BLACK, 66 * s), fill=fc(col, aa, PANEL), anchor='rm')
         sp = ix.get('spark') or []
         if len(sp) > 2:
             g = ease((t - 0.6 - i * 0.3) / 1.0)

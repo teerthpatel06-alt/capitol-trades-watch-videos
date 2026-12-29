@@ -1,0 +1,28 @@
+{
+  "kind": "close",
+  "date": "Tue Dec 29, 2026",
+  "time_label": "Closing moves · Source: AP",
+  "hook": ["NASDAQ −0.6%", "BIG TECH SLIPS"],
+  "highlight": ["−0.6%"],
+  "sub": "Closing bell recap · Dec 29",
+  "thumb_big": {"text": "NASDAQ −0.6%", "up": false},
+  "indices": [
+    {"name": "Nasdaq", "sym": "IXIC", "last": null, "chg_pct": -0.6, "chg_txt": "−0.6%", "spark": []},
+    {"name": "S&P 500", "sym": "SPX", "last": null, "chg_pct": -0.3, "chg_txt": "−0.3%", "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": null, "chg_pct": -0.1, "chg_txt": "−0.1%", "spark": []}
+  ],
+  "broll": {"style": "candles", "caption": "CHIPS SLIDE", "up": false},
+  "movers_title": "Big tech at the close",
+  "movers": [
+    {"sym": "GOOGL", "name": "Alphabet", "chg_pct": -1.6, "chg_txt": "−1.6%", "why": "disclosed Gemini code theft"},
+    {"sym": "NVDA", "name": "Nvidia", "chg_pct": -1.2, "chg_txt": "−1.2%", "why": "big tech pullback"}
+  ],
+  "sources": "Closing moves: AP. News: AP, StockTitan, Yahoo Finance.",
+  "say": {
+    "hook": "The Nasdaq fell 0.6 percent as big tech slipped. Here's Tuesday's close.",
+    "board": "The Nasdaq dropped 0.6 percent, the S and P 500 fell 0.3, and the Dow slipped 0.1.",
+    "broll": "Chip stocks slid before a U.S. law limiting China's chip access starts Friday, and Treasury yields rose.",
+    "movers": "Alphabet fell 1.6 percent after disclosing a Gemini code theft, and Nvidia dropped 1.2.",
+    "outro": "Subscribe for the open tomorrow morning. Education only, not financial advice."
+  }
+}
