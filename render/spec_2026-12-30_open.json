@@ -1,0 +1,28 @@
+{
+  "kind": "open",
+  "date": "Wed Dec 30, 2026",
+  "time_label": "At the open · Source: Business Upturn",
+  "hook": ["CRWD +4%", "CYBER STOCKS POP"],
+  "highlight": ["+4%"],
+  "sub": "Opening bell recap · Dec 30",
+  "indices": [
+    {"name": "S&P 500", "sym": "SPX", "last": null, "chg_pct": -0.04, "spark": []},
+    {"name": "Nasdaq", "sym": "IXIC", "last": null, "chg_pct": -0.02, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": null, "chg_pct": -0.04, "spark": []}
+  ],
+  "broll": {"style": "network", "caption": "CYBER STOCKS POP", "up": true},
+  "movers_title": "Cyber stocks at the open",
+  "movers": [
+    {"sym": "CRWD", "name": "CrowdStrike", "chg_pct": 4.0, "why": "Gemini code theft lifts cyber", "chg_txt": "+4%"},
+    {"sym": "PANW", "name": "Palo Alto Networks", "chg_pct": 3.0, "why": "Gemini code theft lifts cyber", "chg_txt": "+3%"}
+  ],
+  "sources": "Index moves: Business Upturn (at the open), cross-checked with Yahoo Finance. Movers and news: Yahoo Finance, StockTitan.",
+  "say": {
+    "hook": "CrowdStrike is up 4 percent as cyber stocks pop. Here's Wednesday's open.",
+    "board": "The big indexes are flat. The S and P 500 and the Dow are both down 0.04 percent, and the Nasdaq 0.02.",
+    "broll": "Google says code for its Gemini A I was stolen, and cyber stocks are jumping.",
+    "movers": "CrowdStrike is up 4 percent and Palo Alto Networks about 3 in early trading.",
+    "outro": "Subscribe for the closing recap at four twenty Eastern. Education only, not financial advice."
+  },
+  "thumb_big": {"text": "CRWD +4%", "up": true}
+}
