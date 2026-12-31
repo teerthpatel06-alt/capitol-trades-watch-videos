@@ -1,0 +1,29 @@
+{
+  "kind": "open",
+  "date": "Thu Dec 31, 2026",
+  "time_label": "At the open · Source: Business Upturn",
+  "hook": ["FCX +12%", "COPPER TARIFF"],
+  "highlight": ["+12%"],
+  "sub": "Opening bell recap · Dec 31",
+  "indices": [
+    {"name": "S&P 500", "sym": "SPX", "last": 7299.94, "chg_pct": -0.43, "spark": []},
+    {"name": "Nasdaq", "sym": "IXIC", "last": 24601.21, "chg_pct": -0.52, "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": 49723.94, "chg_pct": -0.48, "spark": []}
+  ],
+  "broll": {"style": "coins", "caption": "COPPER TARIFF", "up": true},
+  "movers_title": "Biggest movers at the open",
+  "movers": [
+    {"sym": "FCX", "name": "Freeport-McMoRan", "chg_pct": 12.0, "why": "15% copper import tariff", "chg_txt": "+12%"},
+    {"sym": "SCCO", "name": "Southern Copper", "chg_pct": 7.0, "why": "15% copper import tariff", "chg_txt": "+7%"},
+    {"sym": "NVDA", "name": "NVIDIA", "chg_pct": -0.8, "why": "AI spending worries", "chg_txt": "−0.8%"}
+  ],
+  "sources": "Index moves: Business Upturn (at the open), cross-checked with Invezz. Movers and news: Benzinga, Invezz, Yahoo Finance.",
+  "say": {
+    "hook": "Freeport McMoRan is up about 12 percent on a new copper tariff. Here's the last open of 2026.",
+    "board": "The indexes dip. The S and P 500 is down 0.43 percent, the Nasdaq 0.52, and the Dow 0.48, as oil jumps on Iran worries.",
+    "broll": "Trump set a 15 percent tariff on refined copper imports, starting January first.",
+    "movers": "Freeport is up about 12 percent, Southern Copper about 7, and Nvidia is down 0.8.",
+    "outro": "Subscribe for the closing recap at four twenty Eastern. Education only, not financial advice."
+  },
+  "thumb_big": {"text": "FCX +12%", "up": true}
+}
