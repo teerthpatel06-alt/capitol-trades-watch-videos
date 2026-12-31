@@ -1,0 +1,29 @@
+{
+  "kind": "close",
+  "date": "Thu Dec 31, 2026",
+  "time_label": "Closing moves · Source: Yahoo Finance",
+  "hook": ["OIL +6%", "IRAN FEARS"],
+  "highlight": ["+6%"],
+  "sub": "Closing bell recap · Dec 31",
+  "thumb_big": {"text": "OIL +6%", "up": false},
+  "indices": [
+    {"name": "S&P 500", "sym": "SPX", "last": null, "chg_pct": -0.9, "chg_txt": "−0.9%", "spark": []},
+    {"name": "Nasdaq", "sym": "IXIC", "last": null, "chg_pct": -1.0, "chg_txt": "−1.0%", "spark": []},
+    {"name": "Dow", "sym": "DJI", "last": null, "chg_pct": -0.9, "chg_txt": "−0.9%", "spark": []}
+  ],
+  "broll": {"style": "network", "caption": "IRAN FEARS", "up": false},
+  "movers_title": "Big movers today (midday)",
+  "movers": [
+    {"sym": "FCX", "name": "Freeport-McMoRan", "chg_pct": 12.4, "chg_txt": "+12%", "why": "15% copper import tariff"},
+    {"sym": "UAL", "name": "United Airlines", "chg_pct": -5.0, "chg_txt": "−5%", "why": "higher fuel costs"},
+    {"sym": "ANT", "name": "Anthropic", "chg_pct": -7.1, "chg_txt": "−7%", "why": "rising yields hit AI stocks"}
+  ],
+  "sources": "Closing moves: Yahoo Finance, cross-checked with Business Upturn. Movers (midday) and news: StockTitan, Benzinga, AP.",
+  "say": {
+    "hook": "Oil jumped about 6 percent on Iran fears, and stocks fell on the last day of 2026.",
+    "board": "The S and P 500 fell 0.9 percent, the Nasdaq about 1, and the Dow 0.9. The S and P still ends 2026 up 6.1 percent.",
+    "broll": "Oil surged on a report that Trump is weighing new strikes on Iran, and Treasury yields rose.",
+    "movers": "By midday, Freeport was up about 12 percent on a copper tariff, United down 5, and Anthropic down 7.",
+    "outro": "Happy New Year! Subscribe for the open on Monday. Education only, not financial advice."
+  }
+}
